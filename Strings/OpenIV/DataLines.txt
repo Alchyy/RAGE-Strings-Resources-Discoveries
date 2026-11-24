@@ -61572,6 +61572,7 @@ anm_gator
 anm_gator_splash
 anm_gator_splash_triggered
 anm_gen_eating_carcass
+anm_glass_shatter
 anm_goat_water_drink
 anm_grindstone_spark
 anm_hand_saw_wood
@@ -255906,6 +255907,7 @@ debwoau
 decal
 decal_03
 decal_water_blood
+decalpacks
 decals
 decap_head_000_male
 decap_head_001_male
@@ -259146,6 +259148,7 @@ dirt_grz_transition_04
 dirt_htl_transition_01
 dirt_htl_transition_02
 dirt_htl_transition_03
+dirt_light_brown
 dirt_mask_desert_dust_animal_1
 dirt_mask_dusty
 dirt_mask_dusty_only
@@ -261212,6 +261215,7 @@ dmichau
 dminoau
 dmonk_antag_a_07
 dmonkau
+dn_03
 dne_exterior_colmesh_dummy
 dne_grh_house_ext_window
 dne_notused_p_stden_bank
@@ -263743,6 +263747,7 @@ door_lak_dockhouse_props_19
 door_lak_dockhouse_props_20
 door_lak_hideout_props_22
 door_lak_hideout_props_23
+door_latch
 door_ldj_shack01_front
 door_leadin_evelynmiller
 door_left
@@ -263810,6 +263815,7 @@ door_side_cam_target
 door_sil_house_int_1
 door_sil_house_int_2
 door_six_cabin_front
+door_slam
 door_sol_base_b1_entrance
 door_start
 door_state
@@ -264765,6 +264771,7 @@ drop
 drop_addressing_person_exit_back_a_c_rabbit_01^1
 drop_addressing_person_exit_back_male_skeleton^1
 drop_belt
+drop_box
 drop_carriable_or_remove_from_mount
 drop_chicken
 drop_crate
@@ -267006,6 +267013,8 @@ eagleeye
 eagleeyebasebasic
 eagleeyebasebasicnight
 eagleeyeempty
+eagleeyetrackableentityinfo_script_default
+eagleeyetrackableentityinfo_script_enhanced
 eagleeyetrail
 eagleflies
 eagleflies_idle_pre_explosion_eagleflies
@@ -270100,6 +270109,8 @@ enter_front_ledger
 enter_front_lf
 enter_front_lf_brush
 enter_front_lf_saddle
+enter_front_lside_lf
+enter_front_lside_rf
 enter_front_map
 enter_front_micah
 enter_front_p1_beau
@@ -270138,6 +270149,8 @@ enter_front_player
 enter_front_rf
 enter_front_rf_brush
 enter_front_rf_saddle
+enter_front_rside_lf
+enter_front_rside_rf
 enter_front_rturn
 enter_front_s_crateseat03x
 enter_front_saddle
@@ -301446,6 +301459,7 @@ grab_bottle
 grab_box
 grab_buyer
 grab_cash
+grab_chest
 grab_combat
 grab_crayfish
 grab_door
@@ -302955,6 +302969,7 @@ group_fishingrod
 group_fm01
 group_fm02
 group_heavy
+group_held
 group_id
 group_lasso
 group_lookup
@@ -328487,7 +328502,9 @@ idle_on_train_reverend
 idle_one_prisoner
 idle_oneshot
 idle_oneshot_a
+idle_oneshot_b
 idle_oneshot_c
+idle_oneshot_d
 idle_oneshot_e
 idle_open
 idle_open_half
@@ -508561,6 +508578,7 @@ ped_male_b
 ped_man
 ped_miner
 ped_on_foot
+ped_parachute_canopy_trail
 ped_player
 ped_position
 ped_posse1
@@ -562934,6 +562952,7 @@ run_up_archie
 run_up_edith
 run_up_thomas
 run_upper
+run_variation_a
 run_variations
 run_water
 run_wave_left_hand
@@ -636999,6 +637018,7 @@ veg_tree_fall
 veg_tree_fallen_01
 veg_tree_log_03
 veg_tree_log_04
+veg_tree_log_05
 veg_tree_log_06
 veg_tree_log_10
 vegdrop_trans_carrotgrab_a
@@ -651188,6 +651208,7 @@ walk_up
 walk_up_arthur
 walk_up_john
 walk_up_p_caveentryblock01x_frag
+walk_upper
 walk_water
 walk_water_additive
 walka

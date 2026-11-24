@@ -51491,6 +51491,7 @@ AbsoluteMode
 AbsolutePointHeading
 AbsolutePointHeadingHalfAngle
 AbsolutePointHeadingWeight
+AccelDecelScale
 AccelGrid
 AccelGridNodeIndices
 AccelMax
@@ -51547,6 +51548,7 @@ ActionCombatAlignRate
 ActionConfigFlags
 ActionConfigInfos
 ActionContext
+ActionDataMap
 ActionFlags
 ActionGroups
 ActionLocoClipSetHashW
@@ -51797,6 +51799,7 @@ AimIntroUnholsteredOverrideClipSetHash
 AimLogic
 AimLogicControllers
 AimMaxPitch
+AimMaxYaw
 AimMinPitch
 AimNodes
 AimOffsetEndPosMaxFPSIdle
@@ -52068,6 +52071,7 @@ AllowPurchase
 AllowPursuePlayer
 AllowPursuitSearch
 AllowRecentRepeat
+AllowRecreateProps
 AllowRelease
 AllowRepeat
 AllowRespondToCrimes
@@ -52267,6 +52271,7 @@ Angle
 Angle1Degrees
 Angle2Degrees
 AngleBeyondTargetRelativeToDesiredFlank
+AngleBlendRate
 AngleDelta
 AngleDifferenceForMax
 AngleDifferenceForMin
@@ -53281,6 +53286,7 @@ Back
 BackFacing
 BackHeadingInterpRate
 BackMenuId
+BackOffDistance
 BackOffSpeed
 BackOffTimer
 BackRifleDirectSwapPairSet
@@ -58705,6 +58711,7 @@ CacheCatalogParsableInfo
 CacheDebugResultWhenScanning
 CacheLoaderBufferSizeKB
 CacheParsableInfo
+CachedGetPage
 CalcSatchelItemFromTargetConditions
 CalculateSeatMatrixFromTurretHeading
 Calculation
@@ -59117,6 +59124,7 @@ ChanceToEscalate
 ChanceToGreet
 ChanceToHit
 ChanceToLand
+ChanceToReact
 ChanceToUseCasualAvoidAgainstRunningPed
 ChanceToUseSearchLoco
 ChanceUseNoLootAnimVariationIfTargetWasRobbedHasOffered
@@ -59230,6 +59238,7 @@ CheckLootConditionsForMapBlip
 CheckLosToAgitator
 CheckNumSegments
 CheckPedIsInAppropriateSeat
+CheckPending
 CheckPendingOnly
 CheckPendingToo
 CheckProbability
@@ -61483,6 +61492,7 @@ DisableNonStandardDamageTypes
 DisableOffhandFilters
 DisableOnMount
 DisableOnTrains
+DisableOutOfViewSpawnFallback
 DisableOutroOverShootCheck
 DisableOutroScaling
 DisablePartnerScaleOriginCorrection
@@ -61812,6 +61822,7 @@ DoesntCollideWithPeds
 DoesntCollideWithRagdolls
 DoesntCollideWithVehicles
 DoesntRequireTarget
+DofByAction
 DofName
 DofSettings
 DofSettingsForAiming
@@ -61841,6 +61852,7 @@ DontAdjustStationaryReactionStatus
 DontAdjustTargetForEnterClips
 DontAllowAnyCrossing
 DontAllowOnboardEntryJacks
+DontAllowReselectTask
 DontAttachDuringEnter
 DontAttachDuringExit
 DontAttachPed
@@ -62026,6 +62038,7 @@ DriveByToDuckBlendDuration
 DriveByTransitionRateSpeedUp
 DriveByUpperBodyOnly
 DriveToGetup
+DriveToPose
 Driveby
 DrivebyTransitionIndex
 DrivebyTransitionTypeIndices
@@ -63020,6 +63033,7 @@ EnableGroupIgnore
 EnableHeadLookIK
 EnableHeading
 EnableIK
+EnableIdleShake
 EnableIkForAI
 EnableIkRecoilForAllArmActions
 EnableIkRecoilForGunCocking
@@ -63293,6 +63307,7 @@ EveningStartHour
 Event
 EventBuffer
 EventChannel
+EventContextTemplate
 EventContextTemplates
 EventData
 EventDecayTimeMS
@@ -64777,6 +64792,7 @@ ForcedDoorHandleArmIk
 ForcedEntry
 ForcedEntryExitPoint
 ForcedEntryIncludesGetIn
+ForcedEquippedWeapon
 ForcedExit
 ForcedExitSpeedMax
 ForcedExitSpeedMin
@@ -65322,6 +65338,7 @@ Gradient
 GradientCurve
 GradientGUID
 GradientName
+GradientSetName
 Gradients
 Graphics
 GraphicsComponents
@@ -65979,6 +65996,7 @@ HeightAboveTarget
 HeightAboveTargetForBike
 HeightAboveTargetForHeli
 HeightAboveTargetForTrain
+HeightApproachRate
 HeightBaseWorld
 HeightBlendBoneData
 HeightBlendRate
@@ -68357,6 +68375,7 @@ InputMagToIncreaseDeadZoneMin
 InputPitchLimits
 InputScaling
 InputSettings
+InputSourceHandle
 InputStyle
 InputTangent
 InputThreshold
@@ -69635,6 +69654,7 @@ LeftSideSceneOriginBone
 LeftStickAtMaxStength
 LeftStickAtMinStength
 LeftTexture
+LeftUsageInfo
 LeftVehicle
 LeftWire
 Leftover
@@ -70572,6 +70592,7 @@ MPT_MALE
 MPT_TEEN
 MPTextId
 MPWarpInOut
+MPWeaponLoadout
 MP_BountyLagrasSwamp
 MP_BountyLagrasSwamp_Dark
 MP_BountyPosterClarity
@@ -70869,6 +70890,7 @@ MaxAngularHeadingVelocityAi
 MaxAngularHeadingVelocityPlayer
 MaxAngularHeadingVelocityPlayerFPS
 MaxAngularHeadingVelocityPlayerForcedStandAim
+MaxAngularSpeed
 MaxAngularVelocity
 MaxAngularVelocityScaleFactor
 MaxAnimPhaseForCameraFraming
@@ -70954,6 +70976,7 @@ MaxCompEntityModelInfos
 MaxComponent
 MaxConcurrentPerZone
 MaxConcurrentTotal
+MaxConfrontDistance
 MaxCorpseLandJitter
 MaxCount
 MaxCoverHeight
@@ -71150,6 +71173,7 @@ MaxFacingThreshold
 MaxFallHeight
 MaxFlapDuration
 MaxFleeMoveBlendRatio
+MaxFleeSpeed
 MaxFlinchDistance
 MaxForceBlockedHeadingAngleDot
 MaxForceFiringDistance
@@ -71304,6 +71328,7 @@ MaxNearbyToFindPerFrame
 MaxNoInRange
 MaxNormalZForFlatten
 MaxNormalZForFlatten_Movable
+MaxNormalisedScale
 MaxNumBounds
 MaxNumDescriptions
 MaxNumEnemiesInMeleeCombatForCombatPromptChecks
@@ -71353,6 +71378,7 @@ MaxPassengersInCar
 MaxPathLengthToPoint
 MaxPctg
 MaxPedModelInfos
+MaxPedSpeed
 MaxPeds
 MaxPedsMultiplier
 MaxPedsToCheck
@@ -71444,6 +71470,7 @@ MaxRollForLookBehind
 MaxRollFromBrake
 MaxRollFromStick
 MaxRollOffset
+MaxRootDelta
 MaxRotScale
 MaxRotSpeed
 MaxRotationEulerLimits
@@ -71457,6 +71484,7 @@ MaxRouteSizeForCower
 MaxRumbleAmplitude
 MaxRumbleIntensityBad
 MaxRumbleIntensityGood
+MaxRunDistance
 MaxScale
 MaxScaleLimits
 MaxScaleZ
@@ -72099,6 +72127,7 @@ MinCircleRadius
 MinClearDistanceBelow
 MinCollisionTestRadius
 MinComponent
+MinConfrontDistance
 MinContactDepthForContinuousPushActivation
 MinCorpseLandJitter
 MinCount
@@ -72385,6 +72414,7 @@ MinNearClipAfterExtraPullIn
 MinNoReticuleAimTime
 MinNormalDot
 MinNormalZForFlatten
+MinNormalisedScale
 MinNumPassengers
 MinNumPeds
 MinNumberFakeApproaches
@@ -72416,6 +72446,7 @@ MinPassengersForAttraction
 MinPathLengthForValidExit
 MinPctg
 MinPedFwdToEntryDotToClampInitialOrientation
+MinPedSpeed
 MinPedSpeedToActivateRagdoll
 MinPeds
 MinPedsBehindFleeingPlayerToCull
@@ -72469,10 +72500,12 @@ MinRightStickRateModifier
 MinRiverFlowForRapids
 MinRoll
 MinRollToDoExtraTest
+MinRootDelta
 MinRotDelta
 MinRotScale
 MinRotationLimit
 MinRotationalSpeedScale
+MinRunDistance
 MinSafeOrbitDistanceScalingForExtensions
 MinSafeRadiusReductionWithinPedMoverCapsule
 MinScale
@@ -72514,6 +72547,7 @@ MinSpeedLeewayToStartFromPursue
 MinSpeedOverride
 MinSpeedScaling
 MinSpeedShakeAmplitude
+MinSpeedThreshold
 MinSpeedToAbortOpenDoor
 MinSpeedToAbortOpenDoorCombat
 MinSpeedToAbortOpenDoorPlayer
@@ -73284,6 +73318,7 @@ MovementDetectionTime
 MovementDirection
 MovementEnabled
 MovementLerpScale
+MovementMaxWeight
 MovementMinLerpTime
 MovementModeConditionalIdle
 MovementModeIdle
@@ -73299,6 +73334,8 @@ MovementRadius
 MovementSpeed
 MovementSpeedThreshold
 MovementToStrafeClipSet
+MoverCapsuleOffset
+MoverCapsuleRadius
 MoverCapsuleRadiusOverrideForNonBipeds
 MoverFixupData
 MovieFileName
@@ -74203,6 +74240,7 @@ OnMovingGround
 OnNotBeingPushed
 OnOffFades
 OnOffTimes
+OnRankChange
 OnScreenImmediateDetectionRange
 OnScreenStickinessModifier
 OnShotPickupActions
@@ -74450,6 +74488,7 @@ OutputIndex
 OutputMax
 OutputMin
 OutputTangent
+OutputValue
 Outro
 OutroActionResult
 OutroAmbientEventType
@@ -75880,6 +75919,7 @@ PathOffsetFromSideOfVehicle
 PathOutOfFlockingMinDuration
 PathOverride
 PathSearchCompletionRadius
+PathSearchRadius
 PathToMap
 PathType
 PathZoneMappings
@@ -76148,6 +76188,7 @@ Percent
 Percentage
 PercentageFromCentreOfRoadToStop
 PercentageOfOrbitDistanceToTerminate
+PercentageReach
 PercentageToCentreOfRoadToMoveToTheSides
 PerceptionInfo
 PerceptionRangeModifierHash
@@ -76393,6 +76434,7 @@ PitchPullAroundSpringConstant
 PitchPullAroundSpringDampingRatio
 PitchRatioForLinearVZMax
 PitchRatioForLinearVZMin
+PitchRotationSpeed
 PitchScaling
 PitchSettings
 PitchSideAngle
@@ -76479,6 +76521,7 @@ PlayerControlledInstaLootIfCrossing
 PlayerControlledInstaLootIfDirectPathToEntryObstructed
 PlayerCopCarModifier
 PlayerCopModifier
+PlayerCoverEnter
 PlayerDamagedByAIModifier
 PlayerDamagedByPlayerModifier
 PlayerDeath
@@ -76907,6 +76950,8 @@ ProbeForCollisionsInScenarioFlee
 ProbeHeightAbovePelvis
 ProbeIds
 ProbeLength
+ProbeMaxOffset
+ProbeMinOffset
 ProbeRadius
 ProbeResults
 ProbeYOffset
@@ -77787,6 +77832,7 @@ RagdollIntoWaterVelocity
 RagdollOnRelease
 RagdollPanicExit
 RagdollPlayerDistanceThreshold
+RagdollRetreatDistance
 RagdollScale
 RagdollToAnimatedBlendInDuration
 RagdollType
@@ -77821,6 +77867,7 @@ RandomLootabilitySelector
 RandomLootabilitySelectors
 RandomMaxAngle
 RandomModelsSet
+RandomRankMax
 RandomRotation
 RandomSpreadMax
 RandomWeight
@@ -77971,6 +78018,7 @@ RecoilAccuracyMin
 RecoilAccuracyToAllowHeadShotAI
 RecoilAccuracyToAllowHeadShotPlayer
 RecoilErrorTime
+RecoilPath
 RecoilPenalty
 RecoilRate
 RecoilRecoveryRate
@@ -78097,6 +78145,7 @@ RelativeTargetDist
 RelativeToActualTargetPosition
 RelativeToAllies
 RelativeToLeader
+RelativeZoomSpeed
 RelaxDuration
 Relaxation
 RelaxedAimingLongArmsOffset
@@ -78504,6 +78553,7 @@ RightSideSceneOriginBone
 RightStickAtMaxStength
 RightStickAtMinStength
 RightTexture
+RightUsageInfo
 RightWire
 RippleBumpiness
 RippleBumpinessWindScale
@@ -78551,6 +78601,7 @@ RollInputResponse
 RollInputSettings
 RollLimitBlendRate
 RollLimits
+RollOverUpperBound
 RollSettings
 RollSpeed
 RollSpeedLimits
@@ -79243,6 +79294,7 @@ Scale
 Scale9LowerScale
 Scale9UpperScale
 ScaleAccelWithDelta
+ScaleAnimDuration
 ScaleEnd
 ScaleFactor
 ScaleHeadShotImpulseWithSpineOrientation
@@ -79291,6 +79343,7 @@ ScavengingProperties
 Scenario
 ScenarioActionType
 ScenarioAttractionDistance
+ScenarioAudioSettings
 ScenarioBlockMountStowing
 ScenarioBlockMounting
 ScenarioBreakoutSpeed
@@ -80110,6 +80163,7 @@ SkipRemotePlayer
 SkipStartPositionApproach
 SkipToEnterState
 SkipToNextActionOnFailedApproach
+SkipTodWhenFinished
 SkipTrappedCheckSuccess
 SkipVehiclePetrolTankDamage
 SkipVictim
@@ -80299,6 +80353,7 @@ SortCategory
 SortOrder
 SortedVertices
 Sound
+SoundChildrenSettings
 SoundCooldown
 SoundHashName
 SoundMaps
@@ -80352,8 +80407,10 @@ SpawnDistance
 SpawnDraftAnimals
 SpawnFemalePedsOnly
 SpawnHistoryRange
+SpawnInViewMin
 SpawnInterval
 SpawnMalePedsOnly
+SpawnOutOfViewMin
 SpawnPositions
 SpawnProbability
 SpawnPropInLeftHand
@@ -80427,6 +80484,7 @@ SpeechContext
 SpeechContextList
 SpeechHash
 SpeechLine
+SpeechParamsName
 SpeechRuleSet
 SpeechRuleSets
 SpeechType
@@ -80459,6 +80517,7 @@ SpeedPitchSpringConstant
 SpeedPitchSpringDampingRatio
 SpeedRatio
 SpeedScalingStepSize
+SpeedShakeSettings
 SpeedStart
 SpeedToAlwaysDive
 SpeedToFleeInVehicle
@@ -80676,6 +80735,7 @@ StartAnimatedTurnsD
 StartBaseCameraAnim
 StartBaseOrbitCamera
 StartCatchFall
+StartChasingDistance
 StartClipWaitTime
 StartClipWaitTimePlayer
 StartDefault
@@ -80749,6 +80809,7 @@ StatBType
 StatId
 StatModifierArray
 StatName
+StatSetName
 StatSets
 StatType
 StatValue
@@ -81041,6 +81102,7 @@ StickCenteredBodyLeanYFastMax
 StickCenteredBodyLeanYFastMin
 StickCenteredBodyLeanYSlowMax
 StickCenteredBodyLeanYSlowMin
+StickControl
 StickDownDuration
 StickDownMinRange
 StickRotation
@@ -81086,6 +81148,7 @@ StopResponseWhenExpired
 StopRunAndGunLimitLeft
 StopRunAndGunLimitRight
 StopSpeed
+StopTargetRadius
 StopTolerance
 StopTurnThresholdDegrees
 StopWatchDistance
@@ -81183,6 +81246,7 @@ StrikeBoneSetAttrs
 StrikeBoneTag
 StrikeDistance
 StrikeSettings
+StrikeTextureName
 String
 StringData
 StringData2
@@ -82196,6 +82260,8 @@ TextureKey
 TextureName
 TextureQuality
 TextureRatioHysteresis
+TextureScaleMax
+TextureScaleMin
 TextureSetName
 TextureSource
 TextureTxd
@@ -82433,6 +82499,8 @@ TimeMax
 TimeMin
 TimeMinBeforeLastPoint
 TimeMinBeforeLastPointType
+TimeMinutesDontSpawnAfterDying
+TimeMinutesDontSpawnAfterFleeing
 TimeMult
 TimeOfDay
 TimeOfDayDofModifers
@@ -82514,6 +82582,7 @@ TimeToLive
 TimeToLiveMax
 TimeToLiveMilliSeconds
 TimeToLiveMin
+TimeToLook
 TimeToLookAhead
 TimeToLookAheadForCollision
 TimeToLookBehind
@@ -83254,6 +83323,7 @@ UpperBodyZOffset
 UpperBound
 UpperBoundGroup
 UpperBoundHours
+UpperKeyValue
 UpperbodyArchetypes
 UpperbodyFilter
 UprootsSiblings
@@ -83552,6 +83622,7 @@ UseRouteInterceptionCheckToExitVehicle
 UseSDF
 UseScenarioProp
 UseScenarioStartPositionAsOrigin
+UseScenarioTimeLimits
 UseSceneInWater
 UseSceneOriginForRelativeHeadingDuringBlendout
 UseSearchlight
@@ -84308,6 +84379,7 @@ VantageHelpers
 VantagePoints
 VarClipSetId
 VariableClipID
+VariableMotionID
 Variance
 Variants
 Variation
@@ -84362,6 +84434,7 @@ VehicleAimInterpolateOutDuration
 VehicleAimIntroPlayRate
 VehicleAmbientDensityMultiplier
 VehicleAmbientDensityMultiplier_Base
+VehicleApproachSpeed
 VehicleAttachBone
 VehicleAttachPart
 VehicleAttackAngle
@@ -139468,6 +139541,7 @@ anm_gator
 anm_gator_splash
 anm_gator_splash_triggered
 anm_gen_eating_carcass
+anm_glass_shatter
 anm_goat_water_drink
 anm_grindstone_spark
 anm_hand_saw_wood
@@ -392249,6 +392323,7 @@ decalblendopacitygbuffer0
 decalblendopacitygbuffer1
 decalblendopacitygbuffer2
 decalblendopacitygbuffer3
+decalpacks
 decals
 decalsampler
 decaltint
@@ -396734,6 +396809,7 @@ dirt_grz_transition_04
 dirt_htl_transition_01
 dirt_htl_transition_02
 dirt_htl_transition_03
+dirt_light_brown
 dirt_mask_desert_dust_animal_1
 dirt_mask_dusty
 dirt_mask_dusty_only
@@ -399792,6 +399868,7 @@ dmonk_greet_j_04
 dmonk_greet_j_05
 dmonk_greet_j_06
 dmonkau
+dn_03
 dne_exterior_colmesh_dummy
 dne_grh_house_ext_window
 dne_notused_p_stden_bank
@@ -402581,6 +402658,7 @@ door_lak_dockhouse_props_19
 door_lak_dockhouse_props_20
 door_lak_hideout_props_22
 door_lak_hideout_props_23
+door_latch
 door_ldj_shack01_front
 door_leadin_evelynmiller
 door_left
@@ -402652,6 +402730,7 @@ door_side_cam_target
 door_sil_house_int_1
 door_sil_house_int_2
 door_six_cabin_front
+door_slam
 door_sol_base_b1_entrance
 door_start
 door_state
@@ -404200,6 +404279,7 @@ drop_addressing_person_exit_back_a_c_rabbit_01^1
 drop_addressing_person_exit_back_male_skeleton^1
 drop_animal
 drop_belt
+drop_box
 drop_carriable_or_remove_from_mount
 drop_chicken
 drop_coin
@@ -408792,6 +408872,8 @@ eagleeye
 eagleeyebasebasic
 eagleeyebasebasicnight
 eagleeyeempty
+eagleeyetrackableentityinfo_script_default
+eagleeyetrackableentityinfo_script_enhanced
 eagleeyetrail
 eagleflies
 eagleflies_abandon
@@ -414842,6 +414924,8 @@ enter_front_ledger
 enter_front_lf
 enter_front_lf_brush
 enter_front_lf_saddle
+enter_front_lside_lf
+enter_front_lside_rf
 enter_front_map
 enter_front_micah
 enter_front_p1.awc
@@ -414881,6 +414965,8 @@ enter_front_player
 enter_front_rf
 enter_front_rf_brush
 enter_front_rf_saddle
+enter_front_rside_lf
+enter_front_rside_rf
 enter_front_rturn
 enter_front_s_crateseat03x
 enter_front_saddle
@@ -423309,6 +423395,8 @@ fAmbientAnimsMaxDistToTargetSq
 fAmbientAnimsMinDistToTargetSq
 fAmbientPedsWeight
 fAngleFromCenter
+fAngleSpreadMax
+fAngleSpreadMin
 fAngularAccelerationCoeff
 fAngularMovementWhenCockingCoeff
 fAngularMovementWhenCockingCoeffMP
@@ -423392,6 +423480,7 @@ fBaseCapsuleOffset
 fBaseCritHitChance
 fBaseRowDistanceLineAbreast
 fBaseRowDistanceShapeV
+fBattleAwarenessDistance
 fBehindScoreMinDistance
 fBehindScorePenalty
 fBiasRightSideHeading
@@ -423735,6 +423824,8 @@ fFocusScaleForHitType
 fFollowRoadStartDelayLoose
 fFollowRoadStartDelayStrict
 fFollowRoadStopDelayLoose
+fForceIgnoreActiveCombatantDistanceThreshold
+fForceIgnoreActiveCombatantHeightThreshold
 fForceLeanInDirectionAmountMax
 fForceLeanInDirectionAmountMin
 fForceRampMaxSpeed
@@ -462191,6 +462282,7 @@ grab_bottle
 grab_box
 grab_buyer
 grab_cash
+grab_chest
 grab_combat
 grab_crayfish
 grab_door
@@ -463989,6 +464081,7 @@ group_fishingrod
 group_fm01
 group_fm02
 group_heavy
+group_held
 group_id
 group_lasso
 group_lookup
@@ -505048,7 +505141,9 @@ idle_on_train_reverend
 idle_one_prisoner
 idle_oneshot
 idle_oneshot_a
+idle_oneshot_b
 idle_oneshot_c
+idle_oneshot_d
 idle_oneshot_e
 idle_open
 idle_open_half
@@ -562156,6 +562251,7 @@ linger_j_joe
 linkMods
 linkTextures
 linkedEntity
+linkedLightGuid
 linkedModels
 linked_anim_scene_index
 linked_authored_count
@@ -675656,6 +675752,7 @@ nCurrentWeaponSlot
 nDisableExtras
 nInitialDriveGears
 nLastBustMessageNumber
+nMaxNumActiveCombatants
 nMaximumWantedLevel
 nMonetaryValue
 nOarConfiguration
@@ -729075,6 +729172,7 @@ overrideHash
 overrideIndices
 overrideIntensity
 overrideLifeTime
+overrideNightIntensity
 override_end
 override_infinite_deadeye
 override_legendary_outlaw_mission_cooldown
@@ -777989,6 +778087,7 @@ ped_oxygen_bubbles
 ped_oxygen_scuba_bubbles
 ped_oxygen_scuba_bubbles_l
 ped_oxygen_scuba_mist
+ped_parachute_canopy_trail
 ped_player
 ped_position
 ped_posse1
@@ -866019,6 +866118,7 @@ run_up_archie
 run_up_edith
 run_up_thomas
 run_upper
+run_variation_a
 run_variations
 run_water
 run_wave_left_hand
@@ -890325,12 +890425,15 @@ scaleCurve
 scaleDirectional
 scaleDistance
 scaleFactor
+scaleLimitMax
+scaleLimitMin
 scaleMax
 scaleMin
 scalePitch
 scaleRandomOffset
 scaleStart
 scaleTime
+scaleWithEntity
 scaleXY
 scaleZ
 scale_
@@ -891990,6 +892093,7 @@ scenarios_money_pile
 scenarios_take_coins
 scenariotype
 scene
+sceneBlockIs
 sceneId
 sceneName
 sceneOrigin
@@ -960739,6 +960843,7 @@ uOffStairsAutoVaultDelay
 uOverlayType
 uPairFailedConvoCacheMapSize
 uPlayerStumbleDelay
+uPriorityTarget
 uRenderingMode
 uRepeatedAttemptsBeforeTeleportToLeader
 uRumbleDuration
@@ -985770,6 +985875,7 @@ veg_tree_log_03
 veg_tree_log_03+hi
 veg_tree_log_04
 veg_tree_log_04+hi
+veg_tree_log_05
 veg_tree_log_06
 veg_tree_log_06+hi
 veg_tree_log_10
@@ -1001695,6 +1001801,7 @@ walk_up
 walk_up_arthur
 walk_up_john
 walk_up_p_caveentryblock01x_frag
+walk_upper
 walk_water
 walk_water_additive
 walka

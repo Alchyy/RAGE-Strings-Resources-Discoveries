@@ -185183,6 +185183,7 @@
 0x5305F01E AbsolutePointHeading
 0x5986A9BA AbsolutePointHeadingHalfAngle
 0x95F8E530 AbsolutePointHeadingWeight
+0x44B24E79 AccelDecelScale
 0xB5FB73CB AccelGrid
 0xE529D603 AccelGridNodeIndices
 0x5B746556 AccelMax
@@ -185244,6 +185245,7 @@
 0x71A165E6 ActionConfigFlags
 0xA709130C ActionConfigInfos
 0xD9112ED9 ActionContext
+0x0798168E ActionDataMap
 0x8FC24F3A ActionFlags
 0x87DE1EF8 ActionGroups
 0x4A4D8CD5 ActionLocoClipSetHashW
@@ -185548,6 +185550,7 @@
 0x7CCFB48E AimLogic
 0x4E4BCD77 AimLogicControllers
 0xB244927C AimMaxPitch
+0xDE430086 AimMaxYaw
 0x80F636D0 AimMinPitch
 0xBE26149C AimNodes
 0x9CBE6894 AimOffsetEndPosMaxFPSIdle
@@ -185849,6 +185852,7 @@
 0x75C69E37 AllowPursuePlayer
 0x73A0D017 AllowPursuitSearch
 0x7DFD9D50 AllowRecentRepeat
+0x39ABFCC1 AllowRecreateProps
 0xA4EB4ED2 AllowRelease
 0xDAD4952E AllowRepeat
 0xBECCD747 AllowRespondToCrimes
@@ -186124,6 +186128,7 @@
 0xE38D3F2F Angle1Degrees
 0x26CCB8FB Angle2Degrees
 0x209C9A68 AngleBeyondTargetRelativeToDesiredFlank
+0x51DB6EB8 AngleBlendRate
 0x2BEE85F2 AngleDelta
 0x839AD5C2 AngleDifferenceForMax
 0xE1990A5D AngleDifferenceForMin
@@ -187505,6 +187510,7 @@
 0x35D898DC BackFacing
 0x63BE7AE3 BackHeadingInterpRate
 0x1A2BED6E BackMenuId
+0xDF06FB73 BackOffDistance
 0xC9EFAB09 BackOffSpeed
 0xE7EB6684 BackOffTimer
 0x78D5B4D9 BackRifleDirectSwapPairSet
@@ -193785,6 +193791,7 @@
 0xDC6690F6 CacheDebugResultWhenScanning
 0xEFE87A49 CacheLoaderBufferSizeKB
 0x6D4D6F74 CacheParsableInfo
+0x748CFA84 CachedGetPage
 0x89D69F9E CachedObjectiveText
 0xA2629115 Cage Hit Test - Large Cage
 0xA0D2A024 Cage Hit Test - Medium Cage
@@ -194390,6 +194397,7 @@
 0xBDBDF6F1 ChanceToGreet
 0x208F5D99 ChanceToHit
 0x1013A553 ChanceToLand
+0x99A20CEB ChanceToReact
 0x62725810 ChanceToUseCasualAvoidAgainstRunningPed
 0x82C3B6BD ChanceToUseSearchLoco
 0x3E2120EB ChanceUseNoLootAnimVariationIfTargetWasRobbedHasOffered
@@ -194555,6 +194563,7 @@
 0x18826135 CheckLosToAgitator
 0x78BA42E1 CheckNumSegments
 0xE49A957B CheckPedIsInAppropriateSeat
+0xDE85939E CheckPending
 0x3B44FD70 CheckPendingOnly
 0xD5A45922 CheckPendingToo
 0x25A983D7 CheckPlayer
@@ -197624,6 +197633,7 @@
 0xB2DF0EEF DisableOffhandFilters
 0x6E842204 DisableOnMount
 0xEDDA2C26 DisableOnTrains
+0x6788FC5D DisableOutOfViewSpawnFallback
 0xA3A99C1C DisableOutroOverShootCheck
 0x4842E495 DisableOutroScaling
 0x47A77EF5 DisablePartnerScaleOriginCorrection
@@ -197978,6 +197988,7 @@
 0xC1F772DC DoesntCollideWithRagdolls
 0x391FFA44 DoesntCollideWithVehicles
 0x16A9D6B1 DoesntRequireTarget
+0x0B83F0DF DofByAction
 0x9797632C DofName
 0xB57D7888 DofSettings
 0x15DBC14E DofSettingsForAiming
@@ -198035,6 +198046,7 @@
 0xE517AC9F DontAdjustTargetForEnterClips
 0x70722277 DontAllowAnyCrossing
 0xB2CFD598 DontAllowOnboardEntryJacks
+0x6A2B910A DontAllowReselectTask
 0xE8BEC621 DontAttachDuringEnter
 0xA9659948 DontAttachDuringExit
 0x0BFB788A DontAttachPed
@@ -198267,6 +198279,7 @@
 0x8119CC4B DriveByUpperBodyOnly
 0x011FFD35 DriveDueToPlayerInsideVehicle
 0x5EB8F73B DriveToGetup
+0x54113396 DriveToPose
 0xF8D6EF77 Drive_Coach
 0xC8CA57FF Drive_To_Bank
 0xD4DFF9B8 Drive_To_Strawberry
@@ -199410,6 +199423,7 @@
 0x908BBC7A EnableHeadLookIK
 0x2DC99F4D EnableHeading
 0x6402893C EnableIK
+0x937F44E7 EnableIdleShake
 0x083B8365 EnableIkForAI
 0xBDA521F0 EnableIkRecoilForAllArmActions
 0x9046C841 EnableIkRecoilForGunCocking
@@ -199809,6 +199823,7 @@
 0x67C65572 Event
 0x01D4CD03 EventBuffer
 0x5A2EFD38 EventChannel
+0x55AE7E14 EventContextTemplate
 0xA86C1DCC EventContextTemplates
 0xB85F6876 EventData
 0xA248067E EventDecayTimeMS
@@ -202080,6 +202095,7 @@
 0xC676620E ForcedEntry
 0x0EF61F67 ForcedEntryExitPoint
 0xEDBFDC64 ForcedEntryIncludesGetIn
+0x8FE72D7A ForcedEquippedWeapon
 0xF9BEA250 ForcedExit
 0x6AAF7337 ForcedExitSpeedMax
 0x651B5EBB ForcedExitSpeedMin
@@ -202837,6 +202853,7 @@
 0x07B1BFAD GradientCurve
 0xEFB35CFC GradientGUID
 0xC6F0A000 GradientName
+0xDEF3D25C GradientSetName
 0xADBD7E99 Gradients
 0xAAE4FFAE Grand
 0x99101945 GrandKorrigan
@@ -203924,6 +203941,7 @@
 0x79A2D8B5 HeightAboveTargetForBike
 0x1D88C585 HeightAboveTargetForHeli
 0x504016C6 HeightAboveTargetForTrain
+0x84DC146F HeightApproachRate
 0xDF2CF7FF HeightBaseWorld
 0x78E570F2 HeightBlendBoneData
 0x167E09DD HeightBlendRate
@@ -206630,6 +206648,7 @@
 0x820E369A InputPitchLimits
 0x0AFDB810 InputScaling
 0x0EDDBC0B InputSettings
+0x51673F5C InputSourceHandle
 0x68301799 InputStyle
 0xC34A95E1 InputTangent
 0x5C3ACC5E InputThreshold
@@ -208254,6 +208273,7 @@
 0x383C0FE2 LeftStickAtMinStength
 0xE4EBB68E LeftTexture
 0x08CC6362 LeftThigh
+0x94A7F161 LeftUsageInfo
 0x8D452257 LeftVehicle
 0xA370C6D6 LeftWire
 0x636E4E23 Leftover
@@ -209500,6 +209520,7 @@
 0xD911C0B3 MPTutorial
 0x5DCFCE05 MPTutorialActions
 0x8E44A4F2 MPWarpInOut
+0x936A1503 MPWeaponLoadout
 0xA116F0FA MP_ANIMALS_ALLIGATOR_LEGENDARY_01_PHOTO
 0xB68CCF41 MP_ANIMALS_ALLIGATOR_LEGENDARY_02_PHOTO
 0x45990385 MP_ANIMALS_ALLIGATOR_LEGENDARY_03_PHOTO
@@ -209949,6 +209970,7 @@
 0x03C30755 MaxAngularHeadingVelocityPlayer
 0x8FC5D367 MaxAngularHeadingVelocityPlayerFPS
 0x589E59AC MaxAngularHeadingVelocityPlayerForcedStandAim
+0x91E058FA MaxAngularSpeed
 0x5316A97D MaxAngularVelocity
 0xB330F3A3 MaxAngularVelocityScaleFactor
 0xFBEE2205 MaxAnimPhaseForCameraFraming
@@ -210034,6 +210056,7 @@
 0xFBA610BB MaxComponent
 0xA1E4E61D MaxConcurrentPerZone
 0x95809077 MaxConcurrentTotal
+0x5DA2115F MaxConfrontDistance
 0x61E23FBA MaxCorpseLandJitter
 0x65FD2EC1 MaxCount
 0x45DCA5B8 MaxCoverHeight
@@ -210230,6 +210253,7 @@
 0x15296445 MaxFallHeight
 0x61D204AE MaxFlapDuration
 0xADD302E4 MaxFleeMoveBlendRatio
+0x47057586 MaxFleeSpeed
 0x48A26BC3 MaxFlinchDistance
 0xBD35ED8B MaxForceBlockedHeadingAngleDot
 0x7E35AC26 MaxForceFiringDistance
@@ -210384,6 +210408,7 @@
 0xA41BB47D MaxNoInRange
 0x58BEC903 MaxNormalZForFlatten
 0xB0FCCC9E MaxNormalZForFlatten_Movable
+0x29295462 MaxNormalisedScale
 0xDB2B3E99 MaxNumBounds
 0x8F3F4DD0 MaxNumDescriptions
 0x34890485 MaxNumEnemiesInMeleeCombatForCombatPromptChecks
@@ -210434,6 +210459,7 @@
 0xB2E539F2 MaxPathLengthToPoint
 0x01531DDC MaxPctg
 0x93185D1E MaxPedModelInfos
+0x35EAD78E MaxPedSpeed
 0xD4A412A1 MaxPeds
 0xD7BAFB14 MaxPedsMultiplier
 0xFCB7E495 MaxPedsToCheck
@@ -210525,6 +210551,7 @@
 0xA160BBC8 MaxRollFromBrake
 0xEF33E302 MaxRollFromStick
 0x8E918C55 MaxRollOffset
+0xF536D1B7 MaxRootDelta
 0xE8D99D50 MaxRotScale
 0x8BB24879 MaxRotSpeed
 0xF5481393 MaxRotationEulerLimits
@@ -210538,6 +210565,7 @@
 0x7652927F MaxRumbleAmplitude
 0xF1609B4F MaxRumbleIntensityBad
 0xB40C753F MaxRumbleIntensityGood
+0x6B81D771 MaxRunDistance
 0xFB38C455 MaxScale
 0x10BD0958 MaxScaleLimits
 0x508BF01B MaxScaleZ
@@ -211220,6 +211248,7 @@
 0xD464F88C MinClearDistanceBelow
 0x33E6AEC6 MinCollisionTestRadius
 0x900F4D68 MinComponent
+0x2A7B75A9 MinConfrontDistance
 0xF24130DA MinContactDepthForContinuousPushActivation
 0x445C188F MinCorpseLandJitter
 0x25F678B3 MinCount
@@ -211506,6 +211535,7 @@
 0xA776A7EB MinNoReticuleAimTime
 0xAA97DABB MinNormalDot
 0x7078AD69 MinNormalZForFlatten
+0x02AA2D69 MinNormalisedScale
 0x0F17349E MinNumPassengers
 0x0F150AD1 MinNumPeds
 0xA50A9BA8 MinNumberFakeApproaches
@@ -211537,6 +211567,7 @@
 0x5F28F6BF MinPathLengthForValidExit
 0xE2FC81D1 MinPctg
 0x09728ADB MinPedFwdToEntryDotToClampInitialOrientation
+0xEAADB73E MinPedSpeed
 0x48580F8F MinPedSpeedToActivateRagdoll
 0xF9A8DCB9 MinPeds
 0x1DAD87A7 MinPedsBehindFleeingPlayerToCull
@@ -211590,10 +211621,12 @@
 0xC6E08BC9 MinRiverFlowForRapids
 0x463E2AF0 MinRoll
 0x981DB067 MinRollToDoExtraTest
+0x9A78470A MinRootDelta
 0x5A173798 MinRotDelta
 0x24A6BF97 MinRotScale
 0xC770FF49 MinRotationLimit
 0x8129E3A3 MinRotationalSpeedScale
+0x177A0F29 MinRunDistance
 0x0A958B0E MinSafeOrbitDistanceScalingForExtensions
 0x75D016CC MinSafeRadiusReductionWithinPedMoverCapsule
 0x7E499C48 MinScale
@@ -211635,6 +211668,7 @@
 0xE0F89F0C MinSpeedOverride
 0xBB4263C2 MinSpeedScaling
 0xFCEC4055 MinSpeedShakeAmplitude
+0xC8461170 MinSpeedThreshold
 0x1D61E139 MinSpeedToAbortOpenDoor
 0xE45F5A69 MinSpeedToAbortOpenDoorCombat
 0x8E479A6B MinSpeedToAbortOpenDoorPlayer
@@ -212664,6 +212698,7 @@
 0xEFC836B4 MovementDirection
 0x3C10960B MovementEnabled
 0x33C656BE MovementLerpScale
+0xAA9BEF02 MovementMaxWeight
 0xB041E0C3 MovementMinLerpTime
 0xA6F0E726 MovementModeConditionalIdle
 0x5FC2C499 MovementModeIdle
@@ -212679,6 +212714,8 @@
 0x79B3DA7D MovementSpeed
 0x5D953677 MovementSpeedThreshold
 0xF904503D MovementToStrafeClipSet
+0x91E497AA MoverCapsuleOffset
+0x9854937F MoverCapsuleRadius
 0xF52AA671 MoverCapsuleRadiusOverrideForNonBipeds
 0x79F36CAF MoverFixupData
 0x3216C9E9 MovieFileName
@@ -213990,6 +214027,7 @@
 0x0F42D4AF OnNotBeingPushed
 0x24012D4D OnOffFades
 0xE3E1D3FE OnOffTimes
+0x65F63A80 OnRankChange
 0x7D3A8696 OnScreenImmediateDetectionRange
 0x481A0613 OnScreenStickinessModifier
 0xCD71718E OnSearchEnter
@@ -214349,6 +214387,7 @@
 0x38486F98 OutputMax
 0xA3684F4A OutputMin
 0x7E830F18 OutputTangent
+0xE6E9CB50 OutputValue
 0xBE9C59A3 Outro
 0x1E4A02EB OutroActionResult
 0xAA84D15B OutroAmbientEventType
@@ -215902,6 +215941,7 @@
 0x01026E72 PathOutOfFlockingMinDuration
 0x4C557E69 PathOverride
 0xC4E91BA4 PathSearchCompletionRadius
+0x05BC0E5A PathSearchRadius
 0xA63ED6CB PathToMap
 0x036CD43E PathType
 0x8C2F63BE PathZoneMappings
@@ -216203,6 +216243,7 @@
 0x6EC69735 Percentage
 0xF4C292F6 PercentageFromCentreOfRoadToStop
 0x805ECB7E PercentageOfOrbitDistanceToTerminate
+0xF1A2B454 PercentageReach
 0xA5414F78 PercentageToCentreOfRoadToMoveToTheSides
 0xBD3A7CDE PerceptionInfo
 0x728D7F09 PerceptionRangeModifierHash
@@ -216476,6 +216517,7 @@
 0x40E26A9A PitchPullAroundSpringDampingRatio
 0xB54757B6 PitchRatioForLinearVZMax
 0xA2688264 PitchRatioForLinearVZMin
+0xE462F930 PitchRotationSpeed
 0x2F41EA93 PitchScaling
 0xA528E6E0 PitchSettings
 0x0664BC00 PitchSideAngle
@@ -216589,6 +216631,7 @@
 0x21D4B741 PlayerControlledInstaLootIfDirectPathToEntryObstructed
 0x5830905F PlayerCopCarModifier
 0xF4E269D7 PlayerCopModifier
+0xE504BD1A PlayerCoverEnter
 0x32895176 PlayerDamagedByAIModifier
 0x5A7E08D1 PlayerDamagedByPlayerModifier
 0xA2206548 PlayerDeath
@@ -217145,6 +217188,8 @@
 0x494149E1 ProbeHeightAbovePelvis
 0x5283553D ProbeIds
 0x466B42A3 ProbeLength
+0x6A3FEDCC ProbeMaxOffset
+0xCF485448 ProbeMinOffset
 0x802A31A0 ProbeRadius
 0xB54626CC ProbeResults
 0x6BACD9B2 ProbeYOffset
@@ -218215,6 +218260,7 @@
 0xBD502A3B RagdollOnRelease
 0xEB1040C0 RagdollPanicExit
 0xC62704DE RagdollPlayerDistanceThreshold
+0x47D71D03 RagdollRetreatDistance
 0xF3637C25 RagdollScale
 0x719FAD71 RagdollToAnimatedBlendInDuration
 0xB5EB3F50 RagdollType
@@ -218268,6 +218314,7 @@
 0x1222F79F RandomLootabilitySelectors
 0x8DAA7482 RandomMaxAngle
 0xC45E2D02 RandomModelsSet
+0xC89ED7BC RandomRankMax
 0x238AF217 RandomRotation
 0xD20D164D RandomSpreadMax
 0x34DFE462 RandomWeight
@@ -218478,6 +218525,7 @@
 0xDD03E675 RecoilAccuracyToAllowHeadShotAI
 0x042BCE61 RecoilAccuracyToAllowHeadShotPlayer
 0x6D5743F8 RecoilErrorTime
+0x8054EC20 RecoilPath
 0xA7A26061 RecoilPenalty
 0x2B650045 RecoilRate
 0x2216F5C8 RecoilRecoveryRate
@@ -218626,6 +218674,7 @@
 0xB9B8F84C RelativeToActualTargetPosition
 0xE52ABBAA RelativeToAllies
 0x6E6ECEB9 RelativeToLeader
+0x8815940C RelativeZoomSpeed
 0x729DFB56 RelatveOffset
 0x31375FFD RelaxDuration
 0x6A527E9D Relaxation
@@ -219525,6 +219574,7 @@
 0xF2B07A27 RightStickAtMaxStength
 0xD1250BA0 RightStickAtMinStength
 0x698FB369 RightTexture
+0xFB8375C7 RightUsageInfo
 0x99A61FC2 RightWire
 0x0177E4B1 Riley's Charge
 0x542464D4 Rileys Charge (Vehicles)
@@ -219659,6 +219709,7 @@
 0x3369EEC5 RollInputSettings
 0xE664AC3C RollLimitBlendRate
 0x4408B690 RollLimits
+0x9412C080 RollOverUpperBound
 0xFB36652E RollSettings
 0x7331B435 RollSpeed
 0xA5B3852B RollSpeedLimits
@@ -220571,6 +220622,7 @@
 0xC7CD2076 Scale9LowerScale
 0x30225F13 Scale9UpperScale
 0x2FBFE10B ScaleAccelWithDelta
+0x4BBDEF84 ScaleAnimDuration
 0xF8E4EE2C ScaleEnd
 0xB30151EF ScaleFactor
 0x6D506D3E ScaleHeadShotImpulseWithSpineOrientation
@@ -220627,6 +220679,7 @@
 0x57F55188 Scenario
 0x9900964D ScenarioActionType
 0xD69F1CCF ScenarioAttractionDistance
+0xDB052711 ScenarioAudioSettings
 0x43EC21B1 ScenarioBlockMountStowing
 0x8C38519E ScenarioBlockMounting
 0x5B27B358 ScenarioBreakoutSpeed
@@ -221790,6 +221843,7 @@
 0x300A1895 SkipStartPositionApproach
 0x7929173E SkipToEnterState
 0x77ED1A6E SkipToNextActionOnFailedApproach
+0x5C000805 SkipTodWhenFinished
 0xD7DD8B6E SkipTrappedCheckSuccess
 0x3F739F4E SkipVehiclePetrolTankDamage
 0x281CEA45 SkipVictim
@@ -222033,6 +222087,7 @@
 0x7086135B SortOrder
 0x8085E0B0 SortedVertices
 0x68D4E4FB Sound
+0x7C864873 SoundChildrenSettings
 0x02EDB1F9 SoundCooldown
 0xB78BA572 SoundHashName
 0xF3F9C3F8 SoundMaps
@@ -222119,8 +222174,10 @@
 0xAB05EC5D SpawnDraftAnimals
 0xE6F4EA8B SpawnFemalePedsOnly
 0xE5FFD4CA SpawnHistoryRange
+0x46486DF3 SpawnInViewMin
 0x3B768C77 SpawnInterval
 0x6B9A631E SpawnMalePedsOnly
+0x1118DC05 SpawnOutOfViewMin
 0xDFE3A794 SpawnPositions
 0xF0C424C9 SpawnProbability
 0x5AD482C3 SpawnPropInLeftHand
@@ -222214,6 +222271,7 @@
 0xCACABA22 SpeechContextList
 0xFE6463BD SpeechHash
 0xEA511EA0 SpeechLine
+0xD11EFDD8 SpeechParamsName
 0xED7FDC65 SpeechRuleSet
 0xBF6BC67A SpeechRuleSetData
 0xA7471125 SpeechRuleSets
@@ -222248,6 +222306,7 @@
 0xE74C8B98 SpeedPitchSpringDampingRatio
 0xCF239B6A SpeedRatio
 0x76926E96 SpeedScalingStepSize
+0xDC81C39B SpeedShakeSettings
 0xE5E5B045 SpeedStart
 0xADA4E2EB SpeedToAlwaysDive
 0xEE2A4CD3 SpeedToFleeInVehicle
@@ -222513,6 +222572,7 @@
 0x1A20B5DD StartBaseCameraAnim
 0xC6C9BE42 StartBaseOrbitCamera
 0x48592290 StartCatchFall
+0xCF338F83 StartChasingDistance
 0x0755E3DF StartClipWaitTime
 0x542CA9C8 StartClipWaitTimePlayer
 0x16F96985 StartDefault
@@ -222628,6 +222688,7 @@
 0xD5A34B41 StatId
 0x20579D6E StatModifierArray
 0x9ED31CFA StatName
+0xCA3BC0CD StatSetName
 0x9887CB89 StatSets
 0xE8E2A752 StatType
 0xE11E3297 StatValue
@@ -222959,6 +223020,7 @@
 0x3B5BDFF5 StickCenteredBodyLeanYFastMin
 0xE8DA2DEC StickCenteredBodyLeanYSlowMax
 0xFDA0175B StickCenteredBodyLeanYSlowMin
+0x9835ED11 StickControl
 0xF8DD4984 StickDownDuration
 0x1D199127 StickDownMinRange
 0xAA1EF0F3 StickRotation
@@ -223021,6 +223083,7 @@
 0x3D103635 StopRunAndGunLimitLeft
 0x21E305FF StopRunAndGunLimitRight
 0xACBDFBCE StopSpeed
+0x88E33FAE StopTargetRadius
 0x4EDBE8AD StopTolerance
 0x44155139 StopTurnThresholdDegrees
 0x6232FB04 StopVehicleResponseToPlayer
@@ -223165,6 +223228,7 @@
 0x19759D12 StrikeBoneTag
 0x50968463 StrikeDistance
 0x8E91EDF9 StrikeSettings
+0x2205ED56 StrikeTextureName
 0x93BE81C3 String
 0x21B27639 StringData
 0x940E7AE8 StringData2
@@ -224401,6 +224465,8 @@
 0xB47611A3 TextureName
 0x88A1FE83 TextureQuality
 0x3BE9AE8A TextureRatioHysteresis
+0x07FE1175 TextureScaleMax
+0x8EA315D1 TextureScaleMin
 0x20265BDB TextureSetName
 0x94ABD449 TextureSource
 0x07E7EFDA TextureTxd
@@ -224687,6 +224753,8 @@
 0xE905CF96 TimeMin
 0xDC69C58D TimeMinBeforeLastPoint
 0xBCC71847 TimeMinBeforeLastPointType
+0x78646548 TimeMinutesDontSpawnAfterDying
+0x90B3A4A7 TimeMinutesDontSpawnAfterFleeing
 0x6108A4CD TimeMult
 0x6A8114D8 TimeOfDay
 0xD0C1D53D TimeOfDayDofModifers
@@ -224773,6 +224841,7 @@
 0xDB77CFCC TimeToLiveMax
 0x9DF28501 TimeToLiveMilliSeconds
 0x4B06B7F0 TimeToLiveMin
+0x9BD42749 TimeToLook
 0xDD8E3A21 TimeToLookAhead
 0x48DB5C68 TimeToLookAheadForCollision
 0x9CEE0BA6 TimeToLookBehind
@@ -225879,6 +225948,7 @@
 0x8D3293C9 UpperBound
 0xDE95355E UpperBoundGroup
 0xCB5B1C83 UpperBoundHours
+0x4863FCF1 UpperKeyValue
 0x3EEAECE1 UpperWestElizabeth
 0xA6BC45A9 UpperbodyArchetypes
 0x218C7C16 UpperbodyFilter
@@ -226191,6 +226261,7 @@
 0x2F2E5D34 UseSDF
 0x09B276D7 UseScenarioProp
 0xA98CCEF5 UseScenarioStartPositionAsOrigin
+0x9BB2611B UseScenarioTimeLimits
 0xCF631345 UseSceneInWater
 0x45712BA8 UseSceneOriginForRelativeHeadingDuringBlendout
 0x5AD99DBF UseSearchlight
@@ -227083,6 +227154,7 @@
 0x9320060A VantagePoints
 0x7C7B726E VarClipSetId
 0xDA440C46 VariableClipID
+0x527663C0 VariableMotionID
 0x029C8EE5 Variance
 0xA41C95E0 Variants
 0x02930011 Variation
@@ -227139,6 +227211,7 @@
 0x02DC8821 VehicleAimIntroPlayRate
 0x757865D5 VehicleAmbientDensityMultiplier
 0xF10B4DCA VehicleAmbientDensityMultiplier_Base
+0xC758EBAE VehicleApproachSpeed
 0xCD010A47 VehicleAttachBone
 0x68ECC7FF VehicleAttachPart
 0xBD1A8846 VehicleAttackAngle
@@ -288570,6 +288643,7 @@
 0x605B2A50 anm_gator_splash
 0xC843E51D anm_gator_splash_triggered
 0x5FF271B1 anm_gen_eating_carcass
+0x8627F917 anm_glass_shatter
 0xF0A888B4 anm_goat_water_drink
 0xB3851CF8 anm_grindstone_spark
 0x01A1565E anm_hand_saw_wood
@@ -578304,6 +578378,7 @@
 0x39172858 decalblendopacitygbuffer3
 0x43440FF8 decalinfo_file
 0xC949EFFC decaloverrideinfo_file
+0x900541E4 decalpacks
 0xECFB7AD2 decals
 0xA79AEEC0 decalsampler
 0xB84D48A2 decaltint
@@ -583831,6 +583906,7 @@
 0x04449380 dirt_impact_02
 0xB086EC06 dirt_impact_03
 0x9F6049B9 dirt_impact_04
+0x1337BFF9 dirt_light_brown
 0xA1EF5E45 dirt_limb_01
 0xAC3172C9 dirt_limb_02
 0x666C6740 dirt_limb_03
@@ -587882,6 +587958,7 @@
 0xB8FECDFE dmonk_greet_j_05
 0xE719AA3B dmonk_greet_j_06
 0x575509CD dmonkau
+0x13E343CA dn_03
 0xE7B1C2DB dne_exterior_colmesh_dummy
 0x851F28FD dne_grh_house_ext_window
 0xA734DA4A dne_notused_p_stden_bank
@@ -591021,6 +591098,7 @@
 0xCBD4C7DD door_lak_hideout_props_23
 0x146A0A7C door_large_distant_city_master
 0x78255915 door_large_distant_master
+0xB70C2AEA door_latch
 0xB5896BDF door_ldj_shack01_front
 0x41891587 door_leadin_evelynmiller
 0xFCAE00F3 door_left
@@ -591105,6 +591183,7 @@
 0xA1DDCD98 door_sil_house_int_1
 0x4B4F207C door_sil_house_int_2
 0x0C0ECCC6 door_six_cabin_front
+0x516B8221 door_slam
 0xBE5CD4FD door_sliding
 0x3DF34622 door_small_distant_city_master
 0x29837793 door_small_distant_master
@@ -593272,6 +593351,7 @@
 0x31408735 drop_belt
 0xCFABC22C drop_bighornram
 0xB9E915CB drop_bobcat
+0x7849BBE6 drop_box
 0x50160E56 drop_buck
 0x9C0898A6 drop_bundle
 0x1F15D5A3 drop_carriable_or_remove_from_mount
@@ -598606,6 +598686,8 @@
 0xA0337E30 eagleeyebasebasicnight
 0x30940FD1 eagleeyeempty
 0xB459A6BB eagleeyeinfo_file
+0x49BFE5FF eagleeyetrackableentityinfo_script_default
+0xC6EC4E00 eagleeyetrackableentityinfo_script_enhanced
 0x79244C29 eagleeyetrail
 0x93FEB1B1 eagleflies
 0x701C9FE3 eagleflies_abandon
@@ -605496,6 +605578,8 @@
 0xBB0525E2 enter_front_lf
 0x2E88CC50 enter_front_lf_brush
 0x9B98A9DC enter_front_lf_saddle
+0xD9F998B1 enter_front_lside_lf
+0x3584449D enter_front_lside_rf
 0x1E04E43B enter_front_map
 0xB9DF73F1 enter_front_micah
 0x64ADAB49 enter_front_p1.awc
@@ -605535,6 +605619,8 @@
 0x5055E0AD enter_front_rf
 0xAD54A300 enter_front_rf_brush
 0x01809761 enter_front_rf_saddle
+0xD9130E28 enter_front_rside_lf
+0xA9401E8B enter_front_rside_rf
 0x6C1921C8 enter_front_rturn
 0x441125F8 enter_front_s_crateseat03x
 0x87207583 enter_front_saddle
@@ -614688,6 +614774,8 @@
 0xB12062E5 fAmbientAnimsMinDistToTargetSq
 0x2673F60A fAmbientPedsWeight
 0x0F20B03C fAngleFromCenter
+0xDCD11F4F fAngleSpreadMax
+0xC1EB7165 fAngleSpreadMin
 0x81F7FD51 fAngularAccelerationCoeff
 0x7F038735 fAngularMovementWhenCockingCoeff
 0x9E7D97EC fAngularMovementWhenCockingCoeffMP
@@ -614771,6 +614859,7 @@
 0xBD56E87D fBaseCritHitChance
 0x65300265 fBaseRowDistanceLineAbreast
 0x97456F27 fBaseRowDistanceShapeV
+0x231A7E58 fBattleAwarenessDistance
 0xE39F2A82 fBehindScoreMinDistance
 0x727BF6B2 fBehindScorePenalty
 0xA4F08800 fBiasRightSideHeading
@@ -615116,6 +615205,8 @@
 0x09C5257A fFollowRoadStartDelayLoose
 0xD567DE5F fFollowRoadStartDelayStrict
 0x978529D8 fFollowRoadStopDelayLoose
+0x094118D2 fForceIgnoreActiveCombatantDistanceThreshold
+0xB5403441 fForceIgnoreActiveCombatantHeightThreshold
 0x24B4E5C7 fForceLeanInDirectionAmountMax
 0x1CB7DEE1 fForceLeanInDirectionAmountMin
 0x95E94294 fForceRampMaxSpeed
@@ -658417,6 +658508,7 @@
 0x8EB83BB5 grab_box
 0xA3CA6218 grab_buyer
 0xBF1745AC grab_cash
+0x5E8FCCB3 grab_chest
 0x520D6A1F grab_coin_replace_beer
 0x5F65A26A grab_coin_replace_whiskey
 0xA13E68DA grab_combat
@@ -664650,6 +664742,7 @@
 0x3D6BB542 group_front
 0xFD6BE1F4 group_head
 0xA27A4F9F group_heavy
+0xC715F939 group_held
 0xBE96E058 group_horse
 0x9FF440BA group_id
 0x126210C3 group_lasso
@@ -712829,7 +712922,9 @@
 0x0338DF73 idle_one_prisoner
 0xDD5B1C5F idle_oneshot
 0xD45032A4 idle_oneshot_a
+0x1F86C910 idle_oneshot_b
 0x2DC4E58C idle_oneshot_c
+0xFB1A0037 idle_oneshot_d
 0x9AEC3FD9 idle_oneshot_e
 0x923ACAFC idle_open
 0x4B6609CC idle_open_half
@@ -776526,6 +776621,7 @@
 0x2DD85D31 linkMods
 0xD79B288F linkTextures
 0x94E46079 linkedEntity
+0xDA3E6D0E linkedLightGuid
 0xE365E0F7 linkedModels
 0x26376C22 linked_anim_scene_index
 0x8238ACCE linked_authored_count
@@ -900277,6 +900373,7 @@
 0xB62A9CB2 nDisableExtras
 0x8B78CF68 nInitialDriveGears
 0x6B070B09 nLastBustMessageNumber
+0x5C2DF49D nMaxNumActiveCombatants
 0xA8EC3DC1 nMaximumWantedLevel
 0x62B7A889 nMonetaryValue
 0x33F2F9C1 nOarConfiguration
@@ -970195,6 +970292,7 @@
 0xDA87CCA9 overrideIndices
 0x152A2984 overrideIntensity
 0xE47BA481 overrideLifeTime
+0xFEA821B4 overrideNightIntensity
 0x01BA033B override_end
 0x505FD0FF override_infinite_deadeye
 0xAAEFDC1C override_insect_multi
@@ -1032348,6 +1032446,7 @@
 0xB38AEFE0 ped_oxygen_scuba_bubbles
 0x52CDB9BC ped_oxygen_scuba_bubbles_l
 0x26A5A73C ped_oxygen_scuba_mist
+0xFF428550 ped_parachute_canopy_trail
 0x84137AB5 ped_player
 0x57370E93 ped_position
 0x4EBA6B4C ped_posse1
@@ -1143121,6 +1143220,7 @@
 0x0C339223 run_up_edith
 0x56F7E9F1 run_up_thomas
 0x1F0EB31D run_upper
+0x8A81D45C run_variation_a
 0x80FB8B2E run_variations
 0x76BB1CEC run_water
 0x7CCC7E7C run_wave_left_hand
@@ -1171870,12 +1171970,15 @@
 0x5B239A55 scaleDirectional
 0xE1102904 scaleDistance
 0xEC24B014 scaleFactor
+0x630E9BAB scaleLimitMax
+0x95E0788A scaleLimitMin
 0xBFDC57C5 scaleMax
 0xA718C2BE scaleMin
 0xD0D27D63 scalePitch
 0x0FA9BAB7 scaleRandomOffset
 0x60D19DAE scaleStart
 0x94C22E66 scaleTime
+0xDF5077D4 scaleWithEntity
 0x9CA32637 scaleXY
 0x10FB7C42 scaleZ
 0xC375619F scale_
@@ -1173890,6 +1173993,7 @@
 0xC1C5ACE1 scenarios_take_coins
 0xDB9898DF scenariotype
 0xE0D1FFF4 scene
+0x1C43136D sceneBlockIs
 0xFAFE97A5 sceneId
 0x549CC199 sceneName
 0xA176F880 sceneOrigin
@@ -1259514,6 +1259618,7 @@
 0x267D4AF2 uOverlayType
 0x1304F82D uPairFailedConvoCacheMapSize
 0xAC5B90BB uPlayerStumbleDelay
+0xE995A07B uPriorityTarget
 0x18863A4A uRenderingMode
 0xBE13029B uRepeatedAttemptsBeforeTeleportToLeader
 0x3D6BE54E uRumbleDuration
@@ -1287984,6 +1288089,7 @@
 0x61336DDA veg_tree_log_03+hi
 0x38D070F4 veg_tree_log_04
 0x334985D0 veg_tree_log_04+hi
+0x4A5A1407 veg_tree_log_05
 0x1D2BB9AB veg_tree_log_06
 0xB4D1AE70 veg_tree_log_06+hi
 0x4F20CE00 veg_tree_log_10
@@ -1305973,6 +1306079,7 @@
 0x9E8FA80B walk_up_arthur
 0x3B447096 walk_up_john
 0x7D6F2C4C walk_up_p_caveentryblock01x_frag
+0x53C6A0AB walk_upper
 0xEFA610A9 walk_water
 0xEE2E4B6D walk_water_additive
 0xB85D778A walka

@@ -14,6 +14,7 @@ AbsMaxRelativeHeading
 AbsMinRelativeHeading
 AbsMinVehicleSpeed
 Absolute
+AccelDecelScale
 AccelGrid
 AccelGridNodeIndices
 AccelMax
@@ -36,6 +37,7 @@ AccuracyOffsetShakeHash
 AccuracySpread
 AccurateModeAccuracyModifier
 ActionClipPairs
+ActionDataMap
 ActionModeInjuredBlendOutSet
 Actions
 ActivationFx
@@ -74,6 +76,7 @@ AimFovBlendDuration
 AimHeadingCorrection
 AimIntroRate
 AimMaxPitch
+AimMaxYaw
 AimMinPitch
 AimNodes
 AimOffsetEndPosMaxFPSIdle
@@ -148,6 +151,7 @@ AllowBlendOut
 AllowDefusePostDisputeTimeout
 AllowGrab
 AllowLockOn
+AllowRecreateProps
 AllowRelease
 AllowRepeat
 AllyGunShot
@@ -167,6 +171,7 @@ Amplitude
 AmplitudeLimits
 AnchorPosition
 AnchorRadius
+AngleBlendRate
 AngleRange
 AngleScalingFactor
 AngleStrafeThreshold
@@ -313,6 +318,7 @@ AvoidVerticalRange
 AwayDampingRatio
 AxisScales
 Back
+BackOffDistance
 BackOffSpeed
 BackShotMultiplier
 BackTexture
@@ -517,6 +523,7 @@ CW
 CWeaponInfoBlob
 CWindInfoMgr
 CZonedAssets
+CachedGetPage
 Caliber
 CamDir
 CamPos
@@ -577,6 +584,7 @@ CentralReservationWidth
 ChainingGraph
 Chains
 ChallengeName
+ChanceToReact
 ChancesForJitter
 ChancesToAccelerateAggressive
 ChancesToAccelerateTimid
@@ -587,6 +595,7 @@ CharacterName
 Charged
 Charges
 ChasingTuning
+CheckPending
 CheckPendingOnly
 CheckPendingToo
 CheckWeaponFromEvent
@@ -949,6 +958,7 @@ Disable
 DisableCollision
 DisableForAnimals
 DisableOnTrains
+DisableOutOfViewSpawnFallback
 DisableWantedRelationship
 DisabledConditionalAnims
 DiscardLevel
@@ -995,12 +1005,14 @@ DistrictHash
 Disturbance
 DivingShakeSettings
 DoesCoverPointProvideCoverFromTargets
+DofByAction
 DofName
 DofSettings
 DofSettingsForAiming
 DofSettingsForMobilePhoneShallowDofMode
 DofSettingsInTightSpace
 DomesticatedLevel
+DontAllowReselectTask
 Door
 DoorAlignmentSettings
 DoorBargeForce
@@ -1024,6 +1036,7 @@ DriftLeftExit
 DriftMedian
 DriftRight
 DriftRightExit
+DriveToPose
 Drivers
 DrivingParallelToThreatMaxDistance
 DrivingParallelToThreatMinFacing
@@ -1083,6 +1096,7 @@ EnableFlex
 EnableFlocks
 EnableHeading
 EnableIK
+EnableIdleShake
 EnableInputDirectionModifier
 EnableLeftStirrupIkId
 EnableManipulationSweeps
@@ -1125,6 +1139,7 @@ EscalationDistance
 EscapeTime
 EveningStartHour
 Event
+EventContextTemplate
 EventDisabled
 EventLifetime
 EventMappings
@@ -1343,6 +1358,7 @@ ForceHitVehicle
 ForceMaxStrengthMult
 ForceStayUpright
 ForcedCoverHeight
+ForcedEquippedWeapon
 ForearmL
 ForearmR
 ForgiveDelay
@@ -1433,6 +1449,7 @@ GoodCondition
 GoodConditionOH
 GradientCurve
 GradientName
+GradientSetName
 GraphicsComponents
 GrappleActivationAngle
 GrappleBreakout
@@ -1535,6 +1552,7 @@ HeightAboveTarget
 HeightAboveTargetForBike
 HeightAboveTargetForHeli
 HeightAboveTargetForTrain
+HeightApproachRate
 HeightBlendRate
 HeightBlendSpringConstant
 HeightBlendSpringDampingRatio
@@ -1705,6 +1723,7 @@ InputMagToIncreaseDeadZoneMin
 InputPitchLimits
 InputScaling
 InputSettings
+InputSourceHandle
 InputTangent
 Inputs
 InspectContextString
@@ -1892,6 +1911,7 @@ LeftHandIkOffset
 LeftHandPositionOffset
 LeftStickAtMaxStength
 LeftStickAtMinStength
+LeftUsageInfo
 LegL
 LegProbeOffset
 LegProbeRadius
@@ -2014,6 +2034,7 @@ MBRBlendInSpringConstant
 MBRBlendOutSpringConstant
 MBRSpringDampingRatio
 MPPickupHash
+MPWeaponLoadout
 MTHBlendDurPercentage
 MTHBlendDuration
 MTHFlags
@@ -2054,6 +2075,7 @@ MaxAmplitude
 MaxAngleDelta
 MaxAngleDeltaForLockOnSwitchBlendScaling
 MaxAngularAcceleration
+MaxAngularSpeed
 MaxAttachParentDepthUnderWaterToRemainBuoyant
 MaxAttachParentDepthUnderWaterToRemainBuoyantOut
 MaxAttachParentPitch
@@ -2081,6 +2103,7 @@ MaxCollisionRootSpeedToPausePullBack
 MaxCollisionTestRadius
 MaxCollisionTestRadiusForRagdoll
 MaxCollisionTestRadiusForVault
+MaxConfrontDistance
 MaxCount
 MaxCoverHeight
 MaxCoverHeightOffset
@@ -2114,6 +2137,7 @@ MaxEscalationDistance
 MaxExtraHeightForTowedVehicles
 MaxExtraHeightForVehicleTrailers
 MaxFNumberOfLens
+MaxFleeSpeed
 MaxForwardSpeed
 MaxFov
 MaxFovSpeed
@@ -2169,6 +2193,7 @@ MaxNearClipAtHighAltitude
 MaxNearClipAtMinFov
 MaxNearInFocusDistance
 MaxNearInFocusDistanceBlendLevel
+MaxNormalisedScale
 MaxNumOnLoot
 MaxOcclusion
 MaxOffsetDistance
@@ -2183,6 +2208,7 @@ MaxOrbitPitch
 MaxOrientationDeltaToInterpolate
 MaxOrientationDeltaToInterpolateOnMoveBlendTransition
 MaxPctg
+MaxPedSpeed
 MaxPedsMultiplier
 MaxPedsToCheck
 MaxPenalty
@@ -2206,9 +2232,11 @@ MaxReverseSpeed
 MaxRightStickRateModifier
 MaxRollForLookBehind
 MaxRollOffset
+MaxRootDelta
 MaxRotationLimit
 MaxRotationSpeed
 MaxRumbleAmplitude
+MaxRunDistance
 MaxScreenRatioForMaxFootRoom
 MaxScreenRatioForMaxFootRoomInTightSpace
 MaxScreenRatioForMinFootRoom
@@ -2333,6 +2361,7 @@ MinBulletsBeforeInterrupt
 MinCameraDistance
 MinCameraMoveSpeedToSweepInDirectionOfTravel
 MinCollisionTestRadius
+MinConfrontDistance
 MinCount
 MinCoverHeight
 MinCurrentGait
@@ -2393,6 +2422,7 @@ MinMoveSpeed
 MinMoveSpeedForBailOutOfVehicle
 MinMoveSpeedForDefaultAlignment
 MinNearClipAfterExtraPullIn
+MinNormalisedScale
 MinNumberForValidGroup
 MinOffsetDistance
 MinOffsetRotation
@@ -2407,6 +2437,7 @@ MinOrientationDeltaToCutForReverseAngle
 MinOrientationDeltaToCutWithTrailer
 MinOrientationSpeedToMaintainDirection
 MinPctg
+MinPedSpeed
 MinPenalty
 MinPitchLimit
 MinPitchOffset
@@ -2416,7 +2447,9 @@ MinRadiusForMinTimeSinceLastSpotted
 MinRelativeHeading
 MinRightStickRateModifier
 MinRoll
+MinRootDelta
 MinRotationLimit
+MinRunDistance
 MinSafeOrbitDistanceScalingForExtensions
 MinSafeRadiusReductionWithinPedMoverCapsule
 MinSearchRadius
@@ -2429,6 +2462,7 @@ MinSpeedForMaxRelativeAttachSpringConstant
 MinSpeedFrequencyScale
 MinSpeedScaling
 MinSpeedShakeAmplitude
+MinSpeedThreshold
 MinSpeedToDeactivateMounted
 MinSpeedToJumpOutOfVehicleOnFire
 MinSpringConstant
@@ -2520,12 +2554,15 @@ MoveSpeed
 MoveSpeedThreshold
 MovementEnabled
 MovementLerpScale
+MovementMaxWeight
 MovementMinLerpTime
 MovementModeConditionalIdle
 MovementMotionBlurMaxSpeed
 MovementMotionBlurMaxStrength
 MovementMotionBlurMinSpeed
 MovementRadius
+MoverCapsuleOffset
+MoverCapsuleRadius
 MoverCapsuleRadiusOverrideForNonBipeds
 MovieName
 MovingAroundCornerAlignmentSpringConstant
@@ -2638,6 +2675,7 @@ OnExitEvents
 OnFootLookAtDampingRef
 OnHorseLimit
 OnMount
+OnRankChange
 OnTagEvents
 OnlyMP
 OnlyOneFlock
@@ -2704,6 +2742,7 @@ OutfitCategories
 OutfitTag
 Outfits
 OutputTangent
+OutputValue
 OutroDuration
 OutroMTHPath
 OutroNodeName
@@ -2752,6 +2791,7 @@ PathNodeChildList
 PathNodeKey
 PathNodeList
 PathOffsetFromSideOfVehicle
+PathSearchRadius
 PathType
 PauseName
 PavementFlags
@@ -2795,6 +2835,7 @@ PelvisYawStrength
 Penalties
 Penetration
 PercentageOfOrbitDistanceToTerminate
+PercentageReach
 PerformProbes
 Period
 PermanentDegradationHumanName
@@ -2832,6 +2873,7 @@ PitchPullAroundMinMoveSpeed
 PitchPullAroundSpeedAtMaxMoveSpeed
 PitchPullAroundSpringConstant
 PitchPullAroundSpringDampingRatio
+PitchRotationSpeed
 PitchScaling
 PitchSettings
 PitchSpeed
@@ -2852,6 +2894,7 @@ PlaybackRateSetup
 PlayerCameraRef
 PlayerClips
 PlayerControlHelper
+PlayerCoverEnter
 PlayerDamagedByAIModifier
 PlayerDamagedByPlayerModifier
 PlayerLoitering
@@ -2911,6 +2954,8 @@ ProbeCapsuleHalfHeight
 ProbeCapsuleRadius
 ProbeCount
 ProbeLength
+ProbeMaxOffset
+ProbeMinOffset
 ProbeRadius
 ProgressCurveRef
 ProjDecalInfo
@@ -2971,11 +3016,13 @@ RagdollBlendEnvelopeRef
 RagdollEasily
 RagdollForceSmoothingBlendOutDurationMs
 RagdollForceSmoothingDurationMs
+RagdollRetreatDistance
 RainAmount
 RandomBlendSettings
 RandomClips
 RandomFrameSettings
 RandomMaxAngle
+RandomRankMax
 RandomRotation
 RangeMultiplier
 Ranges
@@ -3001,6 +3048,7 @@ RecoilAccuracyMin
 RecoilAccuracyToAllowHeadShotAI
 RecoilAccuracyToAllowHeadShotPlayer
 RecoilErrorTime
+RecoilPath
 RecoilPenalty
 RecoilRate
 RecoilRecoveryRate
@@ -3048,6 +3096,7 @@ RelativeOrbitHeadingLimitsForClimbUp
 RelativeOrbitHeadingLimitsForHighCornerCover
 RelativePitchAtMaxThrottle
 RelativePitchScaling
+RelativeZoomSpeed
 ReleaseCurveType
 ReleaseDuration
 Reload
@@ -3135,6 +3184,7 @@ RightHandBlendOutDuration
 RightHandPositionOffset
 RightStickAtMaxStength
 RightStickAtMinStength
+RightUsageInfo
 RoadClass
 Rocks
 RollAcceleration
@@ -3145,6 +3195,7 @@ RollCorrectionSpringDampingRatio
 RollInputResponse
 RollInputSettings
 RollLimits
+RollOverUpperBound
 RollSettings
 RollSpeed
 RollSpeedLimits
@@ -3214,6 +3265,7 @@ SameTarget
 Samples
 SamplingMode
 SatchelItem
+ScaleAnimDuration
 ScaleEnd
 ScaleFactor
 ScaleRandomOffset
@@ -3226,6 +3278,7 @@ ScannerSearch
 ScavengerComponents
 ScavengerData
 ScavengerLayout
+ScenarioAudioSettings
 ScenarioCapabilities
 ScenarioDistance
 ScenarioName
@@ -3477,6 +3530,7 @@ SkinPenetration
 SkinPenetrationForAttaching
 SkinningFrameSettings
 SkinnyThreshold
+SkipTodWhenFinished
 Slack
 Slides
 SlideshowData
@@ -3504,6 +3558,7 @@ SoftLockFineAimXYAbsoluteValueCloseAnimal
 SoftPinRadiuses
 SolverType
 Solvers
+SoundChildrenSettings
 SoundHashName
 SoundName
 SoundPosition
@@ -3517,6 +3572,8 @@ Source1
 SourceType
 SpatialStruct
 SpawnDistance
+SpawnInViewMin
+SpawnOutOfViewMin
 SpawnPositions
 SpawnRange
 SpawnRanges
@@ -3540,6 +3597,7 @@ SpeciesName
 SpeciesTunings
 SpecificallyPreventArtPoints
 SpeechChance
+SpeechParamsName
 Speed
 SpeedData
 SpeedDataName
@@ -3553,6 +3611,7 @@ SpeedMin
 SpeedPitchSpringConstant
 SpeedPitchSpringDampingRatio
 SpeedScalingStepSize
+SpeedShakeSettings
 SpeedStart
 SpeedUpEaseCurveType
 SpeedUpEaseType
@@ -3633,6 +3692,7 @@ StandLeftHand
 StandStillTime
 StandardWaypointStyle
 StandingClipSet
+StartChasingDistance
 StartDelayDuration
 StartDisabled
 StartDistanceBehindTarget
@@ -3652,6 +3712,7 @@ StatBName
 StatBType
 StatModifierArray
 StatName
+StatSetName
 StatSets
 StatType
 StatValue
@@ -3680,6 +3741,7 @@ StepDistance
 StepOutPositionBlendInSpringConstant
 StepOutPositionBlendOutSpringConstant
 StepOutPositionBlendSpringConstantForAiming
+StickControl
 StickRotation
 StickyAimDefault
 StickyAimEnvelopeRef
@@ -3690,6 +3752,7 @@ StillScalar
 StopRunAndGunLimitLeft
 StopRunAndGunLimitRight
 StopSpeed
+StopTargetRadius
 StopTolerance
 StoppedTime
 StrafeAcceleration
@@ -3703,6 +3766,7 @@ StrengthType
 StretchWeight
 StrikeDistance
 StrikeSettings
+StrikeTextureName
 String
 StringData
 StringData2
@@ -3820,6 +3884,8 @@ TextureDataPath
 TextureDictionary
 TextureFileName
 TextureName
+TextureScaleMax
+TextureScaleMin
 TextureSource
 TextureVScale
 ThicknessScale
@@ -3889,6 +3955,8 @@ TimeIntervalMS
 TimeLeftBetweenShotsWhereShouldFireIsCached
 TimeLimit
 TimeLine
+TimeMinutesDontSpawnAfterDying
+TimeMinutesDontSpawnAfterFleeing
 TimeOfDayRanges
 TimeOfDaySchedules
 TimeScaleCockRateModifier
@@ -3898,6 +3966,7 @@ TimeScaleHipFireRateModifier
 TimeScaleHipRecoilRateModifier
 TimeScaleRecoilRateModifier
 TimeToExitCarDueToVehicleStuck
+TimeToLook
 TimeToReachTarget
 TimeToReverseCarsBehind
 TimeToReverseDefaultMax
@@ -4033,6 +4102,7 @@ UpperBodyProbeRadius
 UpperBodyTemplate
 UpperBodyZOffset
 UpperBound
+UpperKeyValue
 UpperbodyArchetypes
 UpperbodyFilter
 UpwardMoveSpeedScalingInAir
@@ -4061,6 +4131,7 @@ UseProne
 UseQuickStartClip
 UseRadiusCheckToComputeNavMeshPos
 UseSDF
+UseScenarioTimeLimits
 UseStarts
 UseStops
 UseSweepOffsetIntro
@@ -4076,6 +4147,7 @@ VScale
 ValidRanges
 Values
 VariableClipID
+VariableMotionID
 Variants
 Variation
 VaultBlendEnvelopeRef
@@ -4085,6 +4157,7 @@ Vector3
 VectorReferences
 VehicleAimInterpolateInDuration
 VehicleAimInterpolateOutDuration
+VehicleApproachSpeed
 VehicleAttachPart
 VehicleAttackAngle
 VehicleClothSets
@@ -4871,10 +4944,13 @@ extras
 eyeRedness
 fAcceleration
 fAgitation
+fAngleSpreadMax
+fAngleSpreadMin
 fAngularStrengthModulator
 fAnimDrivenRagdollBlendDuration
 fArrivalDistance
 fAvoidWaterCostModifier
+fBattleAwarenessDistance
 fBlendInDuration
 fBlendOutDuration
 fBlipRevealIntensity
@@ -4907,6 +4983,8 @@ fFacingDistance
 fFacingLowerBound
 fFacingUpperBound
 fFleeStopDistance
+fForceIgnoreActiveCombatantDistanceThreshold
+fForceIgnoreActiveCombatantHeightThreshold
 fForceStrafeDistanceMax
 fForwardProjectionInSeconds
 fGait
@@ -5425,6 +5503,7 @@ limitAngleNeg
 limitAnglePos
 linkTextures
 linkedEntity
+linkedLightGuid
 linkmenuid
 linkshopid
 litDataManagerMetadata
@@ -5546,6 +5625,7 @@ mpName
 ms_decalRenderSettingsGroups
 mthFlags
 multiplicity
+nMaxNumActiveCombatants
 naOcclusionInteriorMetadata
 natural
 nearDrawDistance
@@ -5637,6 +5717,7 @@ overrideDayIntensityMultiplier
 overrideHash
 overrideIntensity
 overrideLifeTime
+overrideNightIntensity
 override_end
 pApproach
 pAttachParent
@@ -5884,14 +5965,18 @@ samplingOffsetStrength
 satchel
 scaleDirectional
 scaleDistance
+scaleLimitMax
+scaleLimitMin
 scaleMax
 scaleMin
 scalePitch
 scaleRandomOffset
+scaleWithEntity
 scattering
 scavengedHeavy
 scavengedLight
 scavengedMedium
+sceneBlockIs
 sceneName
 sceneOrigin
 scorchRadius
@@ -6122,6 +6207,7 @@ uHash
 uInstrumentMultipliers
 uLayerKey
 uOverlayType
+uPriorityTarget
 uRenderingMode
 uRumbleDuration
 uSectorID
