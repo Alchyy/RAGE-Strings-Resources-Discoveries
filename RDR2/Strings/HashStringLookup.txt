@@ -1232484,6 +1232484,9 @@
 0x91FA6868 stream_1
 0x21BE87F2 stream_2
 0x2F85237F stream_3
+0xCC0C5C8B stream_4
+0xD9C9F806 stream_5
+0x66F81264 stream_6
 0xBBED9A46 stream_vehicle_1
 0xFCD3C845 streamedMusc
 0x68BC2999 streamed_ambience/agnes_dowd_whispers

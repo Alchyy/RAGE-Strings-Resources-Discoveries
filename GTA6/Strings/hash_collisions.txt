@@ -1,0 +1,84 @@
+=== HASH COLLISION ===
+Key: 0x0BE29383
+[0] n04_e03_003_slod_children
+[1] nb_13b_hd_1_20_30
+======================
+
+=== HASH COLLISION ===
+Key: 0x167DEEB7
+[0] n08_w10_016_slod_children1
+[1] s09_w10_015_hd
+======================
+
+=== HASH COLLISION ===
+Key: 0x46085E12
+[0] n12_e02_047_hd
+[1] n14_w11_placement_slod_near_0
+======================
+
+=== HASH COLLISION ===
+Key: 0x464E5F60
+[0] s01_w04_placement_instances_med_58
+[1] tr_abi_02_house10a_lod_ab
+======================
+
+=== HASH COLLISION ===
+Key: 0x4BFC8031
+[0] ext_sb_23_carpark
+[1] s08_w15_006_hd
+======================
+
+=== HASH COLLISION ===
+Key: 0x510F06BB
+[0] ds_13_b3_atrium_aftermath_slod_children
+[1] ss_56_instances_long_lod_1
+======================
+
+=== HASH COLLISION ===
+Key: 0x5628EFF9
+[0] ma_ssf_02_mini_golf_gatorheads_c
+[1] n16_w12_placement_slod1_2_783_1119
+======================
+
+=== HASH COLLISION ===
+Key: 0x78BE6696
+[0] nb_nrb_02_instances_long_lod_1
+[1] s05_w08_053_hd
+======================
+
+=== HASH COLLISION ===
+Key: 0x86F03F2C
+[0] n09_w05_placement_instances_long_hd_9
+[1] s12_w07_004_hd
+======================
+
+=== HASH COLLISION ===
+Key: 0x883874F8
+[0] n05_w12_placement_instances_8
+[1] tr_abi_18_am_e_water_scum_algae_gen_c_60_cln
+======================
+
+=== HASH COLLISION ===
+Key: 0x891298A1
+[0] dn_25_building_01_a
+[1] n11_w01_placement_hd_0_50_60
+======================
+
+=== HASH COLLISION ===
+Key: 0x9DD1AFE4
+[0] s03_w03_50
+[1] sn_35_instances_12
+======================
+
+=== HASH COLLISION ===
+Key: 0xB2D67C2B
+[0] n10_w04_036_hd
+[1] sn_07_slod1_19_1871_2251
+======================
+
+=== HASH COLLISION ===
+Key: 0xF9C4FEB2
+[0] s15_w10_001_hd
+[1] ss_metadata_distlodlights_small
+======================
+

@@ -1,0 +1,116 @@
+Red = POI Pointers
+Yellow = Real Locations
+Blue = Misc Locations
+Purple = Teapot Leak
+
+================== POI Pointers ==================
+
+-9686.763, -5110.4473, 85, Coast Guard, c92222
+-9801.491, -5565.009, 300, Key West, c92222
+-8747.357, -6639.849, 85, Naval Base, c92222
+-3256.1433, -5286.0234, 85, Everglades Visitor Centre, c92222
+-1450.0332, -3300.7346, 85, Turkey Point Power Station, c92222
+-2890.3765, -3303.056, 85, Prison, c92222
+-3828.537, -2521.324, 85, Sheriff Station, c92222
+-10124.746, 7036.334, 85, Cape Canaveral, c92222
+-7047.4854, 6657.943, 85, Alligator Farm, c92222
+-6143.165, 5370.5176, 85, Oil Refinery, c92222
+-7913.9453, 4419.3877, 85, Water Treatment, c92222
+-6331.752, 3558.698, 300, Panama City (Port Gellhorn), c92222
+-6912.92, 2d310.9873, 85, Raceway, c92222
+-5185.629, 2404.5515, 85, Disused Water Park, c92222
+-5032.514, 6275.7305, 85, Speedway, c92222
+-4338.591, 6326.165, 300, Daytona,, c92222
+-4444.293, 6440.3457, 85, Police, c92222
+-4246.864, 6448.878, 85, Fire Station, c92222
+-4086.6753, 6286.4087, 85, Hospital, c92222
+-3889.9585, 6668.507, 85, Coast Guard, c92222
+-2497.4253, 6334.3223, 85, Disused Theme Park, c92222
+-1443.7625, 6719.223, 85, Solar Farm, c92222
+-1366.7849, 5753.199, 85, Research Lab, c92222
+1373.3174, 2610.1084, 85, Police, c92222
+996.1548, 2086.6365, 85, Hospital, c92222
+1450.2037, 1563.6888, 85, Fire Station, c92222
+1479.3289, 628.41614, 85, Police, c92222
+1850.34, 444.5338, 85, Hospital, , c92222
+450.36282, -561.4954, 85, Fire Station, c92222
+-59.67769, -1630.431, 85, Aquarium, c92222
+-296.55295, -1864.7012, 85, Tennis Club, c92222
+-715.45294, -1143.6575, 85, Hospital, c92222
+-1264.4025, -1394.7712, 85, Police, c92222
+-1322.2333, -2098.4092, 85, Coast Guard, c92222
+-2661.937, -2322.4504, 85, Shooting Range, c92222
+-2110.3945, -2242.9363, 85, Private Zoo, c92222
+-3167.9377, -550.8096, 85, Fire Station, c92222
+-2059.0686, -766.6954, 85, Airport, c92222
+-1712.2551, 2088.8118, 85, Golf Course, c92222
+-2438.5557, 1687.7717, 85, Landfill Waste Processing, c92222
+-1545.5702, 64.86383, 85, Police, c92222
+-1605.3422, 1048.0217, 85, Stadium, c92222
+-778.23706, 1743.863, 85, Fire Station, c92222
+-1029.0077, 915.702, 85, Hospital, c92222
+-779.3054, 752.6022, 85, Police, c92222
+-1401.368, 734.74554, 85, Police, c92222
+-6912.92, 271.3797, 300, Sebring (Capri), c92222
+
+================== Real Locations ==================
+
+-11500, -2540, 150, Fort Jefferson, eeff00
+11147.799, 301.17114, 225, Glossy, eeff00
+13959.701, -2556.1135, 225, Corbec, eeff00
+13149.118, -3882.7888, 500, Mount Royal, eeff00
+12390.752, -2960.827, 1000, Canouan (Cayo Perico), eeff00
+10636.217, -1907.9492, 225, Charlestown, eeff00
+10445.795, -2419.0813, 225, Barbruce, eeff00
+10615.243, -705.4165, 225, Canouan Airport, eeff00
+9946.642, -18.643978, 100, L'Islot, eeff00
+-10738.73, 6428.5493, 150,  Kennedy Space Center, eeff00
+273.0946, 1463.3506, 50, Flagier Memorial Island, eeff00
+-29.227959, 1252.5427, 50, Biscayne Isle, eeff00
+46.236263, 1571.1924, 50, Morningside Picnic Islands, eeff00
+152.48788, 1008.53894, 13.896936, Venetian Toll Plaza, eeff00
+391.02637, 1009.9228, 50, San Marino Island, eeff00
+710.20514, 1005.5708, 50, San Marco Island, eeff00
+-3549.3176, -7704.619, 50, 24°38'27.2"N 81°24'09.2"W, eeff00
+-3262.9683, -5282.3574, 50, Guy Bradley Visitor Center, eeff00
+-10.764416, 173.22813, 300, SkyRise Miami (Cancelled), eeff00
+1460.84, 1385.9987, 13.457504, 75 Dickens Ave, eeff00
+2147.7058, -25.572025, 50, South Pointe Beach, eeff00
+2189.752, -683.2414, 50, South Pointe Park Pier, eeff00
+1730.1392, -117.81633, 50, South Pointe Park, eeff00
+497.70203, 2519.7803, 50, Bird Key, eeff00
+70.20341, -1684.4994, 100, Miami Seaquarium, eeff00
+-207.04965, -914.2807, 100, Brickell Key, eeff00
+777.1926, -556.4723, 150, Dodge Island, eeff00
+1118.1141, -1358.7424, 50, Lamar Lake, eeff00
+1702.4056, -1189.7095, 100, Fisher Island, eeff00
+770.6417, 487.06128, 50, Star Island, eeff00
+-276.67325, -3342.2935, 4.399249, Stiltsville, eeff00
+10882.307, -11906.393, 500, Arecibo Observatory, eeff00
+11383.092, -9897.573, 150, Guantanamo Bay Detention Camp, eeff00
+9552.548, -9915.902, 100, Guantánamo Bay Naval Airfield, eeff00
+
+================== Misc Locations ==================
+
+7000, -13000, 2000, Puerto Rico / Cuba
+-11094.002, 1900.0249, 49.286804, Sea Oil Rig
+-8200, -3299.999, 14.214729, Sea Carrier
+4995.179, -9081.561, 15.639631, Cargo Ship
+3997.2192, -6350.7266, 21.116589, Cargo Ship
+3009.9548, -3335.501, 21.116589, Cargo Ship
+5154.691, -550.1543, 26.740574, Cruise Ship
+13472.791, -8690.955, 250, Unknown Island
+13320.098, -7214.836, 250, Unknown Island
+12261.002, 6334.0195, 250, Unknown Island
+14431.104, 3152.4626, 250, Unknown Island
+-6111.195, -16557.695, 250, Unknown Island
+-5087.5205, -16029.425, 250, Unknown Island
+
+================== Teapot Leak ==================
+
+-716.491, 1324.161, 13.204, [#59] Big Cat Cage Roof (World Event), ec42f5
+-667.412, -1087.195, 2.470, [#65] Everyday Art - Sidewalk Creep (World Event), ec42f5
+-376.573, 1279.046, 3.687, [#66] Everyday Art - Elephant (World Event), ec42f5
+-662.870, 1219.216, 3.009, [#67] Missing Persons Posters - Liquor Store (World Event), ec42f5
+1501.01, 1317.21, 2.85, scripted@non_interactive_events@ped_selfie@prototype@elaborate@chair@head-tilt@sit@m/action, ec42f5
+-5322.57, 3470.53, 66.79, WYMAN (Pool Speech), ec42f5
