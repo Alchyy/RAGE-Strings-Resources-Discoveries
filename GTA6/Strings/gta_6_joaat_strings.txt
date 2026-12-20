@@ -2016,6 +2016,7 @@ a_m_x_aa_mudpark_casual_heavy_mid_00
 a_m_x_aa_mudpark_mixed_mixed_mid_00
 a_m_x_aa_mudparkparty_mixed_mixed_mid_00
 a_m_x_aa_newager_mixed_mixed_mid_00
+a_m_x_aa_nudistfortflaccid_nude_mixed_mid_00
 a_m_x_aa_nudistmudpark_mixed_mixed_mid_00
 a_m_x_aa_nudistswinger_nude_mixed_mid_00
 a_m_x_aa_nudistunstablerevealing_nude_mixed_mid_00
@@ -37936,6 +37937,9 @@ browsflat_mr1_006_medium_n_full
 browsround_fr1_000_short_n_full
 browsround_fr1_001_short_n_full
 browsround_fr1_003_short_n_full
+bruise_tile_000_a
+bruise_tile_000_b
+bruise_tile_000_c
 brush
 brushing
 brushscriptmt
@@ -48815,6 +48819,7 @@ cs_asher_billysgang_head_mr1_cau_000_y_full_lod2
 cs_asher_billysgang_head_mr1_cau_000_y_full_lod3
 cs_aussie
 cs_aussie_head_mr1_cau_231_o_full
+cs_aussie_head_mr1_cau_231_o_full_lod1
 cs_baelux_hairafro_fr1_000_braided_l08_non_sr_p_full
 cs_bailey
 cs_bailey_head_fr1_cau_000_m_full
@@ -48831,6 +48836,7 @@ cs_beau_carson
 cs_beaugray_ms1_vest_000_c0_000_m
 cs_beefslap
 cs_beefslap_head_mr1_cau_204_m_full
+cs_beefslap_head_mr1_cau_204_m_full_lod1
 cs_beelzebub
 cs_belinda_harrington
 cs_benedict_halifax
@@ -48844,6 +48850,7 @@ cs_benedict_halifax_head_mr1_cau_000_m_full_lod3
 cs_benicio_banda
 cs_bert
 cs_bert_head_mr1_cau_232_o_full
+cs_bert_head_mr1_cau_232_o_full_lod1
 cs_bianca_celestino
 cs_big_mike
 cs_billy
@@ -48916,6 +48923,7 @@ cs_cal_head_mr1_cau_000_m_full_lod3
 cs_cal_sister
 cs_cameron
 cs_cameron_head_mr1_cau_219_m_full
+cs_cameron_head_mr1_cau_219_m_full_lod1
 cs_camila_fuentes
 cs_camila_fuentes_head_fr1_lat_000_m_full
 cs_camila_fuentes_head_fr1_lat_000_m_full_lod
@@ -49031,6 +49039,7 @@ cs_dante_fresh_head_mr1_afr_000_m_full
 cs_dante_fresh_head_mr1_afr_000_m_full_lod1
 cs_dardan
 cs_dardan_head_mr1_cau_221_m_full
+cs_dardan_head_mr1_cau_221_m_full_lod1
 cs_darianna
 cs_darianna_hairafropuff_fr1_000_curly_l06_non_sb_n_full
 cs_darianna_head_fr1_afr_000_y_full
@@ -49103,6 +49112,7 @@ cs_dook_head_mr1_afr_000_m_full_lod2
 cs_dook_head_mr1_afr_000_m_full_lod3
 cs_dorean
 cs_dorean_head_fr1_cau_165_o_full
+cs_dorean_head_fr1_cau_165_o_full_lod1
 cs_douche
 cs_doug
 cs_doug_head_mr1_cau_000_m_full
@@ -49193,6 +49203,7 @@ cs_farmm_head_mr1_cau_000_m_full_lod2
 cs_farmm_head_mr1_cau_000_m_full_lod3
 cs_felipe
 cs_felipe_head_mr1_lat_144_o_full
+cs_felipe_head_mr1_lat_144_o_full_lod1
 cs_felix_the_ten_head_mr1_lat_000_m_full
 cs_felix_the_ten_head_mr1_lat_000_m_full_lod
 cs_felix_the_ten_head_mr1_lat_000_m_full_lod2
@@ -49201,6 +49212,7 @@ cs_fire_marshal
 cs_firewitch
 cs_florencio
 cs_florencio_head_mr1_lat_145_m_full
+cs_florencio_head_mr1_lat_145_m_full_lod1
 cs_floyd_martin
 cs_francisco_delgado
 cs_francisco_head_mb1_cau_000_m_full
@@ -49284,6 +49296,7 @@ cs_isabella_head_fr1_cau_000_m_full_lod2
 cs_isabella_head_fr1_cau_000_m_full_lod3
 cs_jacki
 cs_jacki_head_fr1_afr_083_m_full
+cs_jacki_head_fr1_afr_083_m_full_lod1
 cs_jackson_strap
 cs_jada_watts
 cs_jada_watts_head_fr1_afr_000_y_full
@@ -49308,8 +49321,10 @@ cs_jaylah_head_fr1_afr_000_m_full_lod2
 cs_jaylah_head_fr1_afr_000_m_full_lod3
 cs_jeff
 cs_jeff_head_mr1_cau_223_o_full
+cs_jeff_head_mr1_cau_223_o_full_lod1
 cs_jeremy
 cs_jeremy_head_mr1_afr_080_y_full
+cs_jeremy_head_mr1_afr_080_y_full_lod1
 cs_jermaine_dukes
 cs_jerry_turner
 cs_jess
@@ -49342,6 +49357,7 @@ cs_kai_head_mr1_cau_000_m_full_lod2
 cs_kai_head_mr1_cau_000_m_full_lod3
 cs_kamal
 cs_kamal_head_mr1_afr_101_m_full
+cs_kamal_head_mr1_afr_101_m_full_lod1
 cs_karim
 cs_karim_hairmullet_mr1_000_wavy_l04_f03_sf_m_full
 cs_karim_head_mr1_lat_000_y_full
@@ -49475,6 +49491,7 @@ cs_mam_matthews_head_fr1_cau_000_m_full_lod2
 cs_mam_matthews_head_fr1_cau_000_m_full_lod3
 cs_mandy
 cs_mandy_head_fr1_cau_150_y_full
+cs_mandy_head_fr1_cau_150_y_full_lod1
 cs_mangrove_hunter
 cs_mangrove_hunter_head_mr1_cau_000_m_full
 cs_mangrove_hunter_head_mr1_cau_000_m_full_lod
@@ -49486,6 +49503,7 @@ cs_manuel
 cs_manuels_passenger
 cs_marcel
 cs_marcel_head_mr1_afr_103_m_full
+cs_marcel_head_mr1_afr_103_m_full_lod1
 cs_marco
 cs_marco_head_mr1_afr_000_m_full
 cs_marco_head_mr1_afr_000_m_full_lod
@@ -49549,6 +49567,7 @@ cs_mo_organizer
 cs_mollyoshea_fs1_shirt_000_m
 cs_mommy
 cs_mommy_head_fr1_cau_026_o_full
+cs_mommy_head_fr1_cau_026_o_full_lod1
 cs_monalisa
 cs_monalisa_hairpixie_fr1_005_straight_l04_non_sf_p_full
 cs_monalisa_head_fr1_afr_000_m_full
@@ -49619,6 +49638,7 @@ cs_parole_officer
 cs_party_exassist
 cs_percy
 cs_percy_head_mr1_cau_234_o_full
+cs_percy_head_mr1_cau_234_o_full_lod1
 cs_pete_galecki
 cs_petra_navarro
 cs_petra_navarro_head_fr1_cau_000_m_full
@@ -49823,6 +49843,7 @@ cs_tal_ss_head_mr1_cau_000_m_full_lod
 cs_tal_ss_head_mr1_cau_000_m_full_lod2
 cs_terro
 cs_terro_head_mr1_lat_146_o_full
+cs_terro_head_mr1_lat_146_o_full_lod1
 cs_the_destroyer
 cs_the_hitman
 cs_the_president
@@ -49901,6 +49922,7 @@ cs_wade_howard
 cs_watchdealer
 cs_wax
 cs_wax_head_mr1_afr_036_y_full
+cs_wax_head_mr1_afr_036_y_full_lod1
 cs_wesley_simmons
 cs_wyman
 cs_wyman_head_mr1_cau_000_o_full
@@ -49931,6 +49953,7 @@ cs_yolanda_head_fr1_daf_000_m_full
 cs_yolanda_head_fr1_daf_000_m_full_lod1
 cs_yvonne
 cs_yvonne_head_fr1_cau_027_m_full
+cs_yvonne_head_fr1_cau_027_m_full_lod1
 cs_zach
 cs_zach_head_mr1_cau_000_m_full
 cs_zach_head_mr1_cau_000_m_full_lod
@@ -70024,6 +70047,8 @@ equipment_outfit_robe
 equipment_outfit_sleep
 equipment_outfit_swim
 equipment_outfit_underwear
+equipment_plane_helmet
+equipment_plane_helmet_disabled
 equipped
 equipset_weapon_shotgun_semiauto
 equipsetid
@@ -91039,6 +91064,7 @@ head_fo1_lat_005_o_full
 head_fo1_lat_005_o_full_lod
 head_fo1_lat_005_o_full_lod2
 head_fo1_lat_005_o_full_lod3
+head_fr1_04_068_o_c0_001_ab
 head_fr1_afr_000_m_full
 head_fr1_afr_000_m_full_lod
 head_fr1_afr_000_m_full_lod2
@@ -92273,6 +92299,7 @@ head_mo1_lat_001_m_full_lod
 head_mo1_lat_001_m_full_lod2
 head_mo1_lat_001_m_full_lod3
 head_mo1_mea_006_m_eyes_full
+head_mr1_01_056_y_c0_001_ab
 head_mr1_afr_000_m_full
 head_mr1_afr_000_m_full_lod
 head_mr1_afr_000_m_full_lod2
@@ -154458,7 +154485,9 @@ muckspreader_batchlod
 muckspreader_interior_bounds
 mud4_to_sal_1
 mud_moss_tile_000
+mud_tile_000_a
 mud_tile_001
+mud_twigs_tile_000
 mug_b
 mug_c
 muggingmobilityscooter
@@ -257359,6 +257388,9 @@ pelvis
 pen
 pencil
 penis_veins_tile_000
+penis_veins_tile_001
+penis_veins_tile_002
+penis_veins_tile_003
 penumbra
 penumbra/handlinginfo
 penumbra/hullinfo
@@ -360443,6 +360475,13 @@ scan_terrain_insert_pan_001f_cave_gipxy
 scan_terrain_insert_pan_001f_cave_slod
 scan_terrain_insert_pan_001f_tunnel
 scan_terrain_insert_panmodadnock_steps
+scar_bullet_exit_tile_000
+scar_bullet_exit_tile_001
+scar_bullet_tile_000
+scar_bullet_tile_001
+scar_bullet_tile_002
+scar_bullet_tile_003
+scar_bullet_tile_004
 scar_tile_000
 scar_tile_001
 scarecrow_01_hat_male
@@ -360556,7 +360595,9 @@ scenario@characters@buddy@lying@sofa@ch5@onleft@male@average@reactanimscene_male
 scenario@characters@buddy@lying@sofa@onleft@cellphone@male@average@reactanimscene_male_a
 scenario@characters@buddy@lying@sofa@onleft@male@average@coreanimscene
 scenario@characters@buddy@lying@sofa@onleft@male@average@reactanimscene_male_a
+scenario@characters@buddy@lying@sofa@onlside@armrest@cellphone@male@average@coreanimscene
 scenario@characters@buddy@lying@sofa@onlside@armrest@cellphone@male@average@reactanimscene_male_a
+scenario@characters@buddy@lying@sofa@onlside@armrest@male@average@coreanimscene
 scenario@characters@buddy@lying@sofa@onlside@armrest@male@average@reactanimscene_male_a
 scenario@characters@buddy@prop@benchpress@lift@female@average@coreanimscene
 scenario@characters@buddy@prop@benchpress@lift@male@average@coreanimscene
@@ -360763,6 +360804,7 @@ scenario@characters@dps@lying@cabanabed@right@onback@female@average@coreanimscen
 scenario@characters@dps@lying@cabanabed@right@onback@female@average@reactanimscene_female_a
 scenario@characters@dps@lying@cabanabed@right@onback@male@average@coreanimscene
 scenario@characters@dps@lying@cabanabed@right@onback@male@average@reactanimscene_male_a
+scenario@characters@dps@lying@sofa@onlside@armrest@male@average@reactanimscene_male_a
 scenario@characters@dps@sit@armchair@female@average@coreanimscene
 scenario@characters@dps@sit@armchair@female@average@reactanimscene_female_a
 scenario@characters@dps@sit@armchair@female@average@reactanimscene_female_b
@@ -360829,6 +360871,10 @@ scenario@characters@dps@sit@ground@female@average@reactanimscene_female_a
 scenario@characters@dps@sit@ground@female@average@reactanimscene_female_c
 scenario@characters@dps@sit@ground@male@average@coreanimscene
 scenario@characters@dps@sit@ground@male@average@reactanimscene_male_a
+scenario@characters@dps@sit@sofa@atcoffeetable@leftside@female@average@coreanimscene
+scenario@characters@dps@sit@sofa@atcoffeetable@leftside@male@average@coreanimscene
+scenario@characters@dps@sit@sofa@atcoffeetable@middle@female@average@coreanimscene
+scenario@characters@dps@sit@sofa@atcoffeetable@middle@male@average@coreanimscene
 scenario@characters@dps@sit@sofa@atcoffeetable@rightside@female@average@coreanimscene
 scenario@characters@dps@sit@sofa@atcoffeetable@rightside@male@average@coreanimscene
 scenario@characters@dps@sit@sofa@ch3@rightside@female@average@coreanimscene
@@ -388189,7 +388235,10 @@ ss_50_slod1_17_742_1082
 ss_50_slod1_18_1215_1681
 ss_50_slod1_19_1884_2317
 ss_50_ss_50_chop_shop_pickups
+ss_50_ss_50_chop_shop_razorwire_2_broken
+ss_50_ss_50_chop_shop_razorwire_2_intact
 ss_50_ss_50_chop_shop_razorwire_broken
+ss_50_ss_50_chop_shop_razorwire_intact
 ss_50_ss_50_druglab_burnt
 ss_50_ss_50_druglab_burnt_int_interior_int_drg_2_gfa_bespoke_milo_
 ss_50_ss_50_druglab_burnt_int_lod
@@ -438033,33 +438082,53 @@ weapon_unarmed_desc
 weapons
 weapons_bm
 weaponspec_melee_cleaver_01a
+weaponspec_melee_cleaver_01a_active
 weaponspec_melee_crowbar_01a
+weaponspec_melee_crowbar_01a_active
 weaponspec_melee_hammer_01a
+weaponspec_melee_hammer_01a_active
 weaponspec_melee_hammer_03a
+weaponspec_melee_hammer_03a_active
 weaponspec_melee_knife_chef_01a
+weaponspec_melee_knife_chef_01a_active
 weaponspec_melee_knife_combat
 weaponspec_melee_knife_combat_disabled
 weaponspec_melee_knife_default
 weaponspec_melee_knife_default_active
 weaponspec_melee_knife_default_disabled
 weaponspec_melee_knife_diver
+weaponspec_melee_knife_diver_active
 weaponspec_melee_knife_fillet
+weaponspec_melee_knife_fillet_active
 weaponspec_melee_knife_fixed
+weaponspec_melee_knife_fixed_active
 weaponspec_melee_knife_survival
+weaponspec_melee_knife_survival_active
 weaponspec_melee_knife_switchblade
 weaponspec_melee_knife_switchblade_active
 weaponspec_melee_knife_switchblade_disabled
 weaponspec_melee_knife_vegetable_01a
+weaponspec_melee_knife_vegetable_01a_active
 weaponspec_melee_pipe_01a
+weaponspec_melee_pipe_01a_active
 weaponspec_melee_shovel_01a
+weaponspec_melee_shovel_01a_active
 weaponspec_melee_shovel_02a
+weaponspec_melee_shovel_02a_active
 weaponspec_melee_sledgehammer_01a
+weaponspec_melee_sledgehammer_01a_active
 weaponspec_melee_spade_01a
+weaponspec_melee_spade_01a_active
 weaponspec_melee_spade_02a
+weaponspec_melee_spade_02a_active
 weaponspec_melee_spanner_04a
+weaponspec_melee_spanner_04a_active
 weaponspec_melee_spanner_04b
+weaponspec_melee_spanner_04b_active
 weaponspec_melee_wrench_01a
+weaponspec_melee_wrench_01a_active
 weaponspec_melee_wrench_01b
+weaponspec_melee_wrench_01b_active
 weaponspec_tool_detector_default
 weaponspec_tool_detector_default_active
 weaponspec_tool_detector_default_disabled
